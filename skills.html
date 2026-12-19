@@ -16,6 +16,15 @@
 <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
 <script async src="https://qianji-insights.app.workbuddy.host/track.js?sharecode=DE6VBHSFU4" data-site="course"></script>
 <script>document.documentElement.classList.add('js')</script>
+<style>
+  .sk-freeqr{display:flex;gap:22px;align-items:center;background:#f7fbff;border:1px solid #dbe8f7;border-radius:16px;padding:18px 20px;flex-wrap:wrap;margin-top:10px}
+  .sk-freeqr > .js-free-qr{width:260px;max-width:100%;height:auto;border-radius:12px;border:1px solid #dbe8f7;background:#111;flex:0 0 auto}
+  .sk-freeqr-info{flex:1;min-width:220px}
+  .sk-freeqr-info h3{margin:6px 0 8px;font-size:17px}
+  .sk-freeqr-info p{margin:0 0 8px;line-height:1.8;color:var(--ink2);font-size:13.5px}
+  .sk-freeqr-info .sk-note{font-size:12px;color:var(--muted)}
+  @media (max-width:640px){ .sk-freeqr{padding:14px} .sk-freeqr > .js-free-qr{width:220px} }
+</style>
 </head>
 <body class="page-skills">
 
@@ -44,7 +53,7 @@
         <a class="btn ghost" href="#what">先看里面有什么</a>
       </div>
       <p class="sk-note"><b data-qj-sale-state>预告中</b> · 一次买断 · 当前版本长期可用 · 销售期间持续维护与补充更新</p>
-      <p class="sk-note" id="freeGroupNote">免费群入口待配置：配好后这里会变成可点击的「免费加入原一景AI交流群」。付款前请先确认千技站可用；收款只走个人微信人工确认。</p>
+      <p class="sk-note" id="freeGroupNote">先微信扫码免费进「原一景AI交流群」（免费群二维码见下方「两个群，别加错」），看清说明与当期价格，再自愿决定是否购买；免费群不等于购买千技。付款前请先确认千技站可用，收款只走个人微信人工确认。</p>
     </div>
   </section>
 
@@ -100,15 +109,17 @@
 
         <!-- 两个群 -->
         <section class="sk-group" id="group" data-reveal>
-          <h2>两个群，别加错 <span class="sk-lock-tag">免费群不含付费权益</span></h2>
+          <h2 id="join-free">两个群，别加错 <span class="sk-lock-tag">公开页只放免费群二维码</span></h2>
           <p><b>原一景AI交流群（免费）</b>：课程更新、免费实操、一般交流。任何人都能进；这里不是 ¥19.9 的付费权益，也不承诺回答所有问题。</p>
           <p><b>千技共学群（付费，只对买家开放）</b>：千技安装使用、场景搭配、更新通知、不定期案例分享。<b>不承诺固定课表、不承诺每天讲课、不承诺全天一对一秒回</b>；入口在确认收款后随发货消息人工发送，不在公开页面展示。</p>
-          <div class="sk-lock">
-            <div class="sk-lock-k">免费群入口待配置</div>
-            <div class="sk-lock-b">
-              <b>公开页暂不放任何群二维码。</b><br>
-              「原一景AI交流群」的二维码/链接由原一景提供后填入；「千技共学群」入口只发给已付款买家，不公开。<br>
-              <span class="sk-lock-note">两个群都不承诺固定课表、日更讲课或秒回；付款前请先确认千技站可用。</span>
+          <div class="sk-freeqr" id="free-qr">
+            <img class="js-free-qr" src="assets/site/free-group-qr.jpg?v=20261220" alt="原一景AI交流群（免费群）微信二维码" width="260" height="363" loading="lazy">
+            <div class="sk-freeqr-info">
+              <span class="sk-lock-tag">免费群 · 微信扫码进群</span>
+              <h3>原一景AI交流群（免费）</h3>
+              <p>扫码免费进群：课程更新、免费实操、一般交流。进群免费，<b>不等于购买千技</b>，不包含 ¥19.9 / ¥39.9 的付费权益；也不承诺回答所有问题。</p>
+              <p class="sk-note" data-free-exp>原一景AI交流群（免费群）· 二维码约 2026-12-27 前有效，过期后请在本页 / 群公告看最新码。</p>
+              <p class="sk-note">付费群「千技共学群」入口只对买家开放，确认收款后人工私发，不在公开页展示；公开页不放收款码。</p>
             </div>
           </div>
         </section>
@@ -166,8 +177,10 @@
 /* 千技配置：群入口待用户提供后填入（不要编造二维码） */
 window.QIANJI = {
   SITE: 'https://qianji-skills.app.workbuddy.host/?sharecode=RC3MYSG763',
-  FREE_GROUP: '',   // ← 待填：原一景AI交流群 二维码图片地址或群链接（空 = 显示待配置、按钮禁用）
-  PAID_GROUP: ''    // ← 仅买家可见，不在公开页使用
+  FREE_GROUP_QR: 'assets/site/free-group-qr.jpg?v=20261220', // ← 免费群二维码（换码：替换这里路径的版本号 + 替换图片；到期 2026-12-27 前）
+  FREE_GROUP_EXP: '2026-12-27',                              // ← 免费群二维码有效截止（页面提示用）
+  FREE_GROUP: '',   // 可选：外部群链接；留空时按钮滚动到页面内免费群二维码
+  PAID_GROUP: ''    // ← 仅买家可见，不在公开页使用，绝不放公开页/公开素材
 };
 (function () {
   var Q = window.QIANJI || {};
@@ -175,12 +188,15 @@ window.QIANJI = {
   function applyCta() {
     ctas.forEach(function (el) {
       var on = el.getAttribute('data-label-on'), off = el.getAttribute('data-label-off');
-      if (Q.FREE_GROUP) {
+      if (Q.FREE_GROUP_QR || Q.FREE_GROUP) {
         el.disabled = false;
         el.style.opacity = '';
         el.style.cursor = '';
         el.textContent = on;
-        el.onclick = function () { window.open(Q.FREE_GROUP, '_blank', 'noopener'); };
+        el.onclick = function () {
+          if (Q.FREE_GROUP) { window.open(Q.FREE_GROUP, '_blank', 'noopener'); return; }
+          var t = document.getElementById('free-qr'); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        };
       } else {
         el.disabled = true;
         el.style.opacity = '.55';
@@ -190,9 +206,15 @@ window.QIANJI = {
       }
     });
     var n = document.getElementById('freeGroupNote');
-    if (n) n.textContent = Q.FREE_GROUP
-      ? '先免费进「原一景AI交流群」看清说明与当期价格，再自愿决定是否购买；免费群不等于购买千技。'
+    if (n) n.textContent = (Q.FREE_GROUP_QR || Q.FREE_GROUP)
+      ? '先微信扫码免费进「原一景AI交流群」，看清说明与当期价格，再自愿决定是否购买；免费群不等于购买千技，也不含付费权益。付款前请先确认千技站可用，收款只走个人微信人工确认（公开页不放收款码）。'
       : '免费群入口待配置：配好后这里会变成可点击的「免费加入原一景AI交流群」。付款前请先确认千技站可用；收款只走个人微信人工确认。';
+    var qr = document.querySelectorAll('.js-free-qr');
+    for (var i = 0; i < qr.length; i++) { if (Q.FREE_GROUP_QR) qr[i].src = Q.FREE_GROUP_QR; }
+    var exps = document.querySelectorAll('[data-free-exp]');
+    for (var j = 0; j < exps.length; j++) {
+      exps[j].textContent = '原一景AI交流群（免费群）· 二维码约 ' + (Q.FREE_GROUP_EXP || '近期') + ' 前有效，过期后请在本页 / 群公告看最新码。';
+    }
   }
   applyCta();
   var go = document.getElementById('goSite');
