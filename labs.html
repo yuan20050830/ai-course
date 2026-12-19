@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>互动实验室 · 原一景的 AI 课</title>
+<meta name="description" content="原一景的 AI 课 · 互动实验室：提示词改写台、出处核对室、五步交付卡、三查一签，四个两分钟就能做完的小实验，全部在浏览器本地运行。">
+<link rel="canonical" href="https://yuanyijing-ai.app.workbuddy.host/labs.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f6fd0'/%3E%3Ctext x='32' y='45' font-size='36' font-weight='700' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E景%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site/site.css">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="page-labs">
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html"><span class="brand-logo" aria-hidden="true">景</span><span>原一景的 AI 课</span></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html#route">学习路线</a>
+      <a href="index.html#intro">入门课 99 集</a>
+      <a href="index.html#long">工作流实战</a>
+      <a href="skills.html">千技技能包</a>
+      <a class="on" href="labs.html">互动实验</a>
+    </nav>
+    <div class="top-actions"><a class="btn ghost sm" href="index.html">回课程首页</a></div>
+  </div>
+</header>
+
+<main>
+  <section class="lab-hero">
+    <div class="wrap">
+      <span class="kicker">Interactive labs · 4 个小实验</span>
+      <h1>互动实验室</h1>
+      <p class="lead">看完就上手：把「许愿」改成「交代活儿」，挑出有出处的回答，把一句吩咐拆成五步交付卡，再给一份稿子做三查一签。全部在浏览器里跑，不上传、不用登录。</p>
+      <nav class="lab-index" aria-label="实验目录">
+        <a href="#lab-prompt"><b>01</b>提示词改写台</a>
+        <a href="#lab-source"><b>02</b>出处核对室</a>
+        <a href="#lab-five"><b>03</b>五步交付卡</a>
+        <a href="#lab-check"><b>04</b>三查一签</a>
+      </nav>
+    </div>
+  </section>
+
+  <div class="wrap">
+
+    <!-- 实验 01 -->
+    <section class="lab-card" id="lab-prompt" data-reveal>
+      <div class="lab-head">
+        <div>
+          <span class="lab-no">实验 01 · 2 分钟</span>
+          <h2>提示词改写台</h2>
+          <p class="lab-desc">同一件事，只说「帮我做个竞品分析」它只能猜；把对象、交付物、形式说清，它才知道往哪使劲。填三格，看它变清楚。</p>
+        </div>
+        <a class="lab-from" href="lessons/03.html">对应 入门课第 3 课 →</a>
+      </div>
+      <div class="lab-scene"><span class="lab-scene-k">场景</span>领导路过说：帮我弄个方案，下周一要用。你原来只会回一句「好的」，现在先把它改写清楚再开工。</div>
+      <div class="lab-grid">
+        <div class="lab-io">
+          <label class="field"><span>你平时的“许愿句”</span><input id="bRaw" type="text" value="帮我做一份竞品分析" autocomplete="off"></label>
+          <div class="field-row">
+            <label class="field"><span>① 给谁看</span><input id="bWho" type="text" value="部门例会，给领导拍板用" autocomplete="off"></label>
+            <label class="field"><span>② 要它干什么（交付物）</span><input id="bWhat" type="text" value="做一张三家对比表，加三条结论" autocomplete="off"></label>
+          </div>
+          <label class="field"><span>③ 什么形式、什么口吻</span><input id="bHow" type="text" value="一页纸，每条带出处，别超过三百字" autocomplete="off"></label>
+          <div class="lab-actions">
+            <button class="btn primary sm" id="bBuild" type="button">改写成交代活儿</button>
+            <button class="btn ghost sm" id="bSample" type="button">换个例子</button>
+          </div>
+        </div>
+        <div class="lab-out">
+          <div class="lab-out-h"><span class="lab-out-k">交代版提示词</span><button class="copy-btn" type="button" id="bCopy" data-copy="">复制</button></div>
+          <pre class="prompt-out" id="promptOut" aria-live="polite"></pre>
+          <div class="lab-badges" id="bBadges"><span class="lb" data-k="who">对象 ✓</span><span class="lb" data-k="what">交付物 ✓</span><span class="lb" data-k="how">形式口吻 ✓</span></div>
+          <p class="lab-tip">三格都填上，它才知道往哪使劲；空着的那格，它会替你猜。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 实验 02 -->
+    <section class="lab-card" id="lab-source" data-reveal>
+      <div class="lab-head">
+        <div>
+          <span class="lab-no">实验 02 · 1 分钟</span>
+          <h2>出处核对室</h2>
+          <p class="lab-desc">AI 答得越顺，越要回头看：这句话有出处吗？结论有没有超出材料？三条回答，挑出那条「有出处、能核对」的。</p>
+        </div>
+        <a class="lab-from" href="lessons/04.html">对应 入门课第 4 课 →</a>
+      </div>
+      <div class="lab-scene"><span class="lab-scene-k">问题</span>学校门口该不该开一家夜宵店？你让 AI 查了一圈，它给了三条回答。哪一条最靠得住？</div>
+      <div class="quiz-opts" id="srcOpts">
+        <button class="opt" type="button" data-k="A"><span class="opt-tag">甲</span><span>查了一下行业数据：全国校园夜宵市场到 2026 年要突破 900 亿。需求很大，建议直接租下店面，错不了。</span></button>
+        <button class="opt" type="button" data-k="B"><span class="opt-tag">乙</span><span>学校 2025 年招生办数据：在校生约 1.2 万人；本周问卷回收 214 份，68% 填了「晚上十点后想买吃的」（问卷原始表第 3 题）。据此看，需求存在，建议先做两周快闪摊位试试。</span></button>
+        <button class="opt" type="button" data-k="C"><span class="opt-tag">丙</span><span>我朋友说他们学校门口的小吃摊可火了，每天排长队，这事肯定行。</span></button>
+      </div>
+      <div class="lab-feedback" id="srcFb" role="status"></div>
+    </section>
+
+    <!-- 实验 03 -->
+    <section class="lab-card" id="lab-five" data-reveal>
+      <div class="lab-head">
+        <div>
+          <span class="lab-no">实验 03 · 3 分钟</span>
+          <h2>五步交付卡生成器</h2>
+          <p class="lab-desc">把一句「帮我弄个方案」，拆成一张能抄进备忘录、能直接发给 AI 的五步卡：交付物、材料、步骤、分步、标准。边填边生成。</p>
+        </div>
+        <a class="lab-from" href="lessons/L01.html">对应 实战课第 1 节 →</a>
+      </div>
+      <div class="lab-grid">
+        <div class="lab-io">
+          <div class="field-row" style="grid-template-columns:1fr 1.2fr">
+            <label class="field"><span>① 给谁看</span><input id="fWho" type="text" value="部门例会" autocomplete="off"></label>
+            <label class="field"><span>① 交什么</span><input id="fWhat" type="text" value="一张三家对比表＋三条结论" autocomplete="off"></label>
+          </div>
+          <div class="field-row" style="grid-template-columns:1fr 1.6fr">
+            <label class="field"><span>① 什么时候要</span><input id="fWhen" type="text" value="明天中午" autocomplete="off"></label>
+            <label class="field"><span>② 只用哪些材料</span><input id="fMat" type="text" value="三份官网页面和一份报价单" autocomplete="off"></label>
+          </div>
+          <div class="field-row" style="grid-template-columns:1fr 1fr">
+            <label class="field"><span>③ 先让它列什么步骤</span><input id="fStep" type="text" value="定字段、逐家填、写结论" autocomplete="off"></label>
+            <label class="field"><span>④ 第一步先做什么</span><input id="fFirst" type="text" value="只列对比表的字段给我看" autocomplete="off"></label>
+          </div>
+          <div class="field-row" style="grid-template-columns:1fr 1fr">
+            <label class="field"><span>⑤ 什么算好</span><input id="fStd" type="text" value="每条结论带出处" autocomplete="off"></label>
+            <label class="field"><span>⑤ 红线（不许什么）</span><input id="fRed" type="text" value="不许编数字、不许改原文件" autocomplete="off"></label>
+          </div>
+          <div class="lab-actions">
+            <button class="btn ghost sm" id="fSample" type="button">换一个例子</button>
+            <button class="btn ghost sm" id="fClear" type="button">清空重填</button>
+          </div>
+        </div>
+        <div class="lab-out">
+          <div class="lab-out-h"><span class="lab-out-k">五步交付卡</span><button class="copy-btn" type="button" id="fCopy" data-copy="">复制</button></div>
+          <div class="method-card method-edit">
+            <div class="m-rows" id="fiveRows"></div>
+          </div>
+          <p class="lab-tip">这张卡可以直接贴给 AI；五格里的空白，就是它原本要替你猜的地方。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 实验 04 -->
+    <section class="lab-card" id="lab-check" data-reveal>
+      <div class="lab-head">
+        <div>
+          <span class="lab-no">实验 04 · 2 分钟</span>
+          <h2>三查一签 · 挑坑</h2>
+          <p class="lab-desc">下面这段要发出去的稿子里，埋了 4 处坑：数字没出处、结论越界、替人做判断、没签字就群发。点出你认为有问题的句子（可以多选），再核对。</p>
+        </div>
+        <a class="lab-from" href="lessons/L05.html">对应 实战课第 5 节 →</a>
+      </div>
+      <div class="lab-scene" style="background:#fff;border-style:solid;line-height:2">
+        <span class="lab-scene-k">待发稿子</span>
+        <span class="sent" data-bad="1" data-why="数字没出处：「增长 17.3%」找不到原文。查数字：每个数都要能回到原文，找不到就删掉。">本季度销量增长 17.3%，创历史新高。</span>
+        <span class="sent" data-bad="0">本季抽样覆盖华东 3 家门店、共 120 单（来源：门店台账）。</span>
+        <span class="sent" data-bad="2" data-why="结论越界：材料只抽了自家 3 家门店，却说「整个行业都在回暖」。结论要从证据里长出来。">这说明整个行业都在回暖，所有品牌都在涨。</span>
+        <span class="sent" data-bad="3" data-why="替别人做判断：没有证据就断言竞品都会跟涨，还替别人下「停止促销」的决定。改成「从材料看，可能…，需确认」。">已确认竞品下月都会跟涨，建议直接停止我们自己的促销。</span>
+        <span class="sent" data-bad="4" data-why="没签字就群发：「直接群发全员、不用再核」，跳过了过审和你按发送的那一步。">稿子可以直接群发全员，不用再核。</span>
+      </div>
+      <div class="lab-actions">
+        <button class="btn primary sm" id="cCheck" type="button">核对我的选择</button>
+        <button class="btn ghost sm" id="cReset" type="button">重来</button>
+        <span class="lab-tip" id="cCount" style="margin:8px 0 0 6px">已选 0 句</span>
+      </div>
+      <div class="chk-score" id="cScore" role="status">
+        <div class="lab-result-line" id="cLine"></div>
+        <ul class="why-list" id="cWhy"></ul>
+      </div>
+    </section>
+
+    <div class="lab-cta">实验做完了？回到课里，把方法真正用一次：<a href="lessons/03.html">第 3 课 提示词</a> · <a href="lessons/L01.html">实战课第 1 节 五步交付法</a> · <a href="lessons/L05.html">实战课第 5 节 三查一签</a></div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-note">原一景的 AI 课 · 互动实验室。四个实验都在你的浏览器里跑，不联网、不上传；刷新页面后重置。片中旁白为 AI 合成配音；页面与内容原创。</div>
+</footer>
+
+<script src="assets/site/labs.js" defer></script>
+</body>
+</html>

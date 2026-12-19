@@ -1,0 +1,188 @@
+# 原一景的 AI 课
+> 免费 AI 动画课：99 集 AI 入门课 + 20 节 AI 工作流实战课，共 119 节，约 290 分钟。从认识 AI 到编程开发，再到职场工作流与变现；每集附练习卡或方法卡。全部免费、无付费墙。
+
+- [课程首页](https://yuan20050830.github.io/ai-course/)
+- [站点地图](https://yuan20050830.github.io/ai-course/sitemap.xml)
+
+## 入门课 · 99 集（每集约 1 分半，配练习卡）
+
+### 阶段 01 · 认识 AI（第 1–10 集，10 课）
+看懂 AI 的本事和边界：它为什么像，又为什么不可靠。
+
+- [第 1 课 AI 到底是什么？](https://yuan20050830.github.io/ai-course/lessons/01.html) — 它读过很多，但没去过现场
+- [第 2 课 怎么选 AI 工具？](https://yuan20050830.github.io/ai-course/lessons/02.html) — 没有最好的工具，只有合适的活
+- [第 3 课 提示词怎么写？](https://yuan20050830.github.io/ai-course/lessons/03.html) — 别许愿，交代活儿
+- [第 4 课 怎么让它读资料查证？](https://yuan20050830.github.io/ai-course/lessons/04.html) — 先递资料，再要答案
+- [第 5 课 它为什么记不住刚才的话？](https://yuan20050830.github.io/ai-course/lessons/05.html) — 它不记事，它只读眼前
+- [第 6 课 一件大事，怎么让它一次做完？](https://yuan20050830.github.io/ai-course/lessons/06.html) — 大事切小，一件一件交
+- [第 7 课 AI 能替你做决定吗？](https://yuan20050830.github.io/ai-course/lessons/07.html) — 它给建议，你担后果
+- [第 8 课 除了打字，还能怎么用？](https://yuan20050830.github.io/ai-course/lessons/08.html) — 它能听、能看、能说
+- [第 9 课 怎么让它写得更像你？](https://yuan20050830.github.io/ai-course/lessons/09.html) — 给个样子，比夸它一百句管用
+- [第 10 课 学完这十课，接下来怎么练？](https://yuan20050830.github.io/ai-course/lessons/10.html) — 每周交一件真活给它
+
+### 阶段 02 · 使用 AI（第 11–20 集，10 课）
+选一个顺手的工具，问出第一句有用的话。
+
+- [第 11 课 第一次打开，先认三样东西](https://yuan20050830.github.io/ai-course/lessons/11.html) — 先认三样：能说、能给、能查
+- [第 12 课 怎么知道它听懂没有？](https://yuan20050830.github.io/ai-course/lessons/12.html) — 先让它复述，再让它动手
+- [第 13 课 它答得太长，怎么让它短下来？](https://yuan20050830.github.io/ai-course/lessons/13.html) — 要什么样子，直接点菜
+- [第 14 课 想的头绪都没有，怎么办？](https://yuan20050830.github.io/ai-course/lessons/14.html) — 先要五个，再挑一个
+- [第 15 课 它写的东西，怎么挑毛病？](https://yuan20050830.github.io/ai-course/lessons/15.html) — 让它挑一遍，你再改第三遍
+- [第 16 课 怎么拿它学一个新东西？](https://yuan20050830.github.io/ai-course/lessons/16.html) — 把它当老师，还要让它出题
+- [第 17 课 开会录音怎么变成纪要？](https://yuan20050830.github.io/ai-course/lessons/17.html) — 先听全，再挑出待办
+- [第 18 课 它写的东西，能直接发吗？](https://yuan20050830.github.io/ai-course/lessons/18.html) — 发出去之前，先改三处
+- [第 19 课 哪些东西不能往对话框里贴？](https://yuan20050830.github.io/ai-course/lessons/19.html) — 三样东西，别往外贴
+- [第 20 课 用了一个月，回头该看什么？](https://yuan20050830.github.io/ai-course/lessons/20.html) — 月底翻一遍，看它替你省了哪件活
+
+### 阶段 03 · 提示词（第 21–32 集，12 课）
+把一件活拆成它听得懂的话，一步步写清楚。
+
+- [第 21 课 提示词写多长合适？](https://yuan20050830.github.io/ai-course/lessons/21.html) — 写够，不写多
+- [第 22 课 先给它一个角色](https://yuan20050830.github.io/ai-course/lessons/22.html) — 先让它坐对位置
+- [第 23 课 再给它一个反例](https://yuan20050830.github.io/ai-course/lessons/23.html) — 一个正例，配一个不要的
+- [第 24 课 难的事，先要思路](https://yuan20050830.github.io/ai-course/lessons/24.html) — 先要思路，再要答案
+- [第 25 课 给它一张空表](https://yuan20050830.github.io/ai-course/lessons/25.html) — 要它照表填，别让它自由发挥
+- [第 26 课 条件多了，排个主次](https://yuan20050830.github.io/ai-course/lessons/26.html) — 说清哪条最要紧
+- [第 27 课 告诉它哪样算好](https://yuan20050830.github.io/ai-course/lessons/27.html) — 给个标准，它才知道做到哪算完
+- [第 28 课 不确定就说不知道](https://yuan20050830.github.io/ai-course/lessons/28.html) — 加一句：不确定就说不知道
+- [第 29 课 说你要什么，别说你不要什么](https://yuan20050830.github.io/ai-course/lessons/29.html) — 说你要什么，别只列禁条
+- [第 30 课 中文还是英文写？](https://yuan20050830.github.io/ai-course/lessons/30.html) — 用你顺手的，专有名词给原文
+- [第 31 课 不行就一次改一处](https://yuan20050830.github.io/ai-course/lessons/31.html) — 一次只改一句，才知道哪句起作用
+- [第 32 课 把好用的存成卡片](https://yuan20050830.github.io/ai-course/lessons/32.html) — 用顺手的那句，存下来下次用
+
+### 阶段 04 · 日常应用（第 33–60 集，28 课）
+求职、写作、表格、行程——每天用得上的活。
+
+- [第 33 课 微信上怎么开口求人](https://yuan20050830.github.io/ai-course/lessons/33.html) — 先说事，再说麻烦
+- [第 34 课 怎么礼貌地拒绝别人](https://yuan20050830.github.io/ai-course/lessons/34.html) — 拒绝要给替代，不是给理由
+- [第 35 课 周报怎么写不流水账](https://yuan20050830.github.io/ai-course/lessons/35.html) — 写这周变了什么，不写干了啥
+- [第 36 课 简历怎么写才有回音](https://yuan20050830.github.io/ai-course/lessons/36.html) — 简历不写你干过啥，写你能解决啥
+- [第 37 课 面试前怎么准备](https://yuan20050830.github.io/ai-course/lessons/37.html) — 先让它当面试官，考你一轮
+- [第 38 课 自我介绍怎么说](https://yuan20050830.github.io/ai-course/lessons/38.html) — 三十秒，只讲三件事
+- [第 39 课 合同条款看不懂怎么办](https://yuan20050830.github.io/ai-course/lessons/39.html) — 让它挑出要你担责的句子
+- [第 40 课 投诉信怎么写才有用](https://yuan20050830.github.io/ai-course/lessons/40.html) — 事实、诉求、期限，三样写全
+- [第 41 课 体检报告上的指标怎么看](https://yuan20050830.github.io/ai-course/lessons/41.html) — 让它翻译名词，别让它下诊断
+- [第 42 课 同价位怎么挑不踩坑](https://yuan20050830.github.io/ai-course/lessons/42.html) — 同价位比差别，别比牌子
+- [第 43 课 旅行行程怎么排](https://yuan20050830.github.io/ai-course/lessons/43.html) — 先给时间预算，再让它排三站
+- [第 44 课 冰箱里剩什么怎么做](https://yuan20050830.github.io/ai-course/lessons/44.html) — 报出你有的，让它配三道
+- [第 45 课 辅导作业怎么不吵架](https://yuan20050830.github.io/ai-course/lessons/45.html) — 别要答案，让它一步步问
+- [第 46 课 教爸妈用手机](https://yuan20050830.github.io/ai-course/lessons/46.html) — 一次只教一步，学会再加一步
+- [第 47 课 想开始健身怎么排](https://yuan20050830.github.io/ai-course/lessons/47.html) — 先排一周，别排一天
+- [第 48 课 钱都花哪了](https://yuan20050830.github.io/ai-course/lessons/48.html) — 让它把账单归成三类
+- [第 49 课 家里东西坏了先怎么办](https://yuan20050830.github.io/ai-course/lessons/49.html) — 先说症状，再问是哪儿的问题
+- [第 50 课 长文怎么读得快](https://yuan20050830.github.io/ai-course/lessons/50.html) — 先要骨架，再读细节
+- [第 51 课 群里传的消息怎么辨](https://yuan20050830.github.io/ai-course/lessons/51.html) — 先问出处，再看有没有另一面
+- [第 52 课 怎么用 AI 练口语](https://yuan20050830.github.io/ai-course/lessons/52.html) — 让它当陌生人，跟你对话
+- [第 53 课 演讲稿怎么准备](https://yuan20050830.github.io/ai-course/lessons/53.html) — 先定一句话，再排三块
+- [第 54 课 办一场聚会怎么不慌](https://yuan20050830.github.io/ai-course/lessons/54.html) — 倒着排时间，把活分到人
+- [第 55 课 送礼怎么送得合适](https://yuan20050830.github.io/ai-course/lessons/55.html) — 别搜礼物榜，说清他最近念叨啥
+- [第 56 课 卖二手怎么定价](https://yuan20050830.github.io/ai-course/lessons/56.html) — 按同款成交价，定三档
+- [第 57 课 跟客服理论怎么说](https://yuan20050830.github.io/ai-course/lessons/57.html) — 先讲编号，再讲经过，再讲你要的
+- [第 58 课 让 AI 帮你算账](https://yuan20050830.github.io/ai-course/lessons/58.html) — 要它出表，还要它写清怎么算
+- [第 59 课 读书笔记怎么写](https://yuan20050830.github.io/ai-course/lessons/59.html) — 摘三句，写三句你的
+- [第 60 课 今天挑一件今天就做](https://yuan20050830.github.io/ai-course/lessons/60.html) — 今天挑一件，今天就用
+
+### 阶段 05 · 自媒体（第 61–65 集，5 课）
+做号第一步、标题、开头三秒、发完怎么复盘。
+
+- [第 61 课 想开始做账号，第一步做什么](https://yuan20050830.github.io/ai-course/lessons/61.html) — 先想给谁看，再想发什么
+- [第 62 课 标题怎么写才有人点开](https://yuan20050830.github.io/ai-course/lessons/62.html) — 标题不写总结，写点开理由
+- [第 63 课 开头前三秒怎么留住人](https://yuan20050830.github.io/ai-course/lessons/63.html) — 先把最值钱的放最前面
+- [第 64 课 没灵感了怎么找选题](https://yuan20050830.github.io/ai-course/lessons/64.html) — 翻别人问过你的问题
+- [第 65 课 发出去没人看，先改哪](https://yuan20050830.github.io/ai-course/lessons/65.html) — 别先怪平台，先看哪一屏掉人
+
+### 阶段 06 · 知识库（第 66–74 集，9 课）
+把资料变成能问得出来的东西，还能每月复盘。
+
+- [第 66 课 文件堆在桌面怎么整理](https://yuan20050830.github.io/ai-course/lessons/66.html) — 先分常查和存着
+- [第 67 课 知识库和网盘差在哪](https://yuan20050830.github.io/ai-course/lessons/67.html) — 网盘存文件，知识库能问得出
+- [第 68 课 怎么把一份资料放进知识库](https://yuan20050830.github.io/ai-course/lessons/68.html) — 先给它写一句这是什么
+- [第 69 课 文件太多搜不到怎么办](https://yuan20050830.github.io/ai-course/lessons/69.html) — 搜不到，多半是名字没起好
+- [第 70 课 知识库内容过期了怎么办](https://yuan20050830.github.io/ai-course/lessons/70.html) — 给每条标上哪年的
+- [第 71 课 怎么让 AI 只按你的资料答](https://yuan20050830.github.io/ai-course/lessons/71.html) — 先划范围，再让它答
+- [第 72 课 建知识库要不要一次全录](https://yuan20050830.github.io/ai-course/lessons/72.html) — 先录最常用的三份
+- [第 73 课 知识库怎么和同事一起用](https://yuan20050830.github.io/ai-course/lessons/73.html) — 先定谁改谁看，再往里放
+- [第 74 课 知识库用一个月怎么查准不准](https://yuan20050830.github.io/ai-course/lessons/74.html) — 每月抽三条答案回原文核
+
+### 阶段 07 · 自动化（第 75–85 集，11 课）
+哪些活值得交给它自己跑、怎么设、怎么不出岔子。
+
+- [第 75 课 哪些重复活值得自动化](https://yuan20050830.github.io/ai-course/lessons/75.html) — 一周做三遍的活，才值得自动化
+- [第 76 课 自动化和 AI 聊天差在哪](https://yuan20050830.github.io/ai-course/lessons/76.html) — 聊天是你问一句，自动化是它自己跑
+- [第 77 课 先画流程再自动化](https://yuan20050830.github.io/ai-course/lessons/77.html) — 先把活写成三步，再让它自动跑
+- [第 78 课 定时自动跑怎么设](https://yuan20050830.github.io/ai-course/lessons/78.html) — 定好时间，比记着强
+- [第 79 课 什么情况自动跑](https://yuan20050830.github.io/ai-course/lessons/79.html) — 先说什么时候跑，再说什么活
+- [第 80 课 自动发通知怎么不出岔子](https://yuan20050830.github.io/ai-course/lessons/80.html) — 先发给自己看一遍
+- [第 81 课 自动化失败怎么办](https://yuan20050830.github.io/ai-course/lessons/81.html) — 失败要有人知道
+- [第 82 课 自动化别碰不该碰的](https://yuan20050830.github.io/ai-course/lessons/82.html) — 只给能改的，不给能删的
+- [第 83 课 一条自动化值不值得留](https://yuan20050830.github.io/ai-course/lessons/83.html) — 两周没省事，就砍掉
+- [第 84 课 自动化里的 AI 会乱来怎么办](https://yuan20050830.github.io/ai-course/lessons/84.html) — 能自动写，关键一步要人点
+- [第 85 课 手工活怎么搬进自动化](https://yuan20050830.github.io/ai-course/lessons/85.html) — 先手动做三遍，再交给它
+
+### 阶段 08 · 智能体（第 86–96 集，11 课）
+给它工具、划边界，让它把整件事办完。
+
+- [第 86 课 智能体和聊天框差在哪](https://yuan20050830.github.io/ai-course/lessons/86.html) — 聊天框答你，智能体把事办完
+- [第 87 课 智能体能替你跑哪些事](https://yuan20050830.github.io/ai-course/lessons/87.html) — 能查、能做、能交结果
+- [第 88 课 交活给智能体前说清三样](https://yuan20050830.github.io/ai-course/lessons/88.html) — 目标、材料、红线
+- [第 89 课 智能体跑偏了怎么办](https://yuan20050830.github.io/ai-course/lessons/89.html) — 隔几步看一眼，别等交活
+- [第 90 课 智能体怎么用上工具](https://yuan20050830.github.io/ai-course/lessons/90.html) — 你给工具，它按需拿
+- [第 91 课 它办坏了事谁担责](https://yuan20050830.github.io/ai-course/lessons/91.html) — 它动手，你签字
+- [第 92 课 多个智能体怎么分工](https://yuan20050830.github.io/ai-course/lessons/92.html) — 一个写、一个挑、一个改
+- [第 93 课 智能体怎么接上一步](https://yuan20050830.github.io/ai-course/lessons/93.html) — 上一步的输出，是下一步的输入
+- [第 94 课 怎么给智能体设禁区](https://yuan20050830.github.io/ai-course/lessons/94.html) — 先写清它不能碰什么
+- [第 95 课 智能体先拿什么事练手](https://yuan20050830.github.io/ai-course/lessons/95.html) — 从只读不写的小事开始
+- [第 96 课 智能体用了一个月怎么看值不值](https://yuan20050830.github.io/ai-course/lessons/96.html) — 看它交的活，你返工几成
+
+### 阶段 09 · 编程开发（第 97–99 集，3 课）
+不会写代码，也能说清要它写什么、怎么问报错。
+
+- [第 97 课 不会写代码能自己做工具吗](https://yuan20050830.github.io/ai-course/lessons/97.html) — 不会写，也能说清要它写什么
+- [第 98 课 代码报错怎么问](https://yuan20050830.github.io/ai-course/lessons/98.html) — 报错别转述，原文整段贴
+- [第 99 课 课全上完了接下来怎么走](https://yuan20050830.github.io/ai-course/lessons/99.html) — 每做成一件，记下当时怎么问的
+
+## AI 工作流实战课 · 20 节（每节 5–8 分钟，配方法卡）
+
+### 模块一 · 打通工作流
+先把活拆开：五步交付法、四问一复述、分步验收、三查一签
+
+- [第 1 节 别急着问：先把活拆成五步](https://yuan20050830.github.io/ai-course/lessons/L01.html) — 活拆开了，答案才不虚（方法卡：五步交付卡，8.2 分钟）
+- [第 2 节 需求没问清，活就白干一半](https://yuan20050830.github.io/ai-course/lessons/L02.html) — 问清四件事，比写十页值钱（方法卡：四问一复述卡，7.4 分钟）
+- [第 3 节 让 AI 先反问你](https://yuan20050830.github.io/ai-course/lessons/L03.html) — 先让它问，再让它写（方法卡：反问三件套卡，6.7 分钟）
+- [第 4 节 大活拆成能验收的小块](https://yuan20050830.github.io/ai-course/lessons/L04.html) — 大活不是写完的，是一块一块验出来的（方法卡：里程碑表，6.6 分钟）
+- [第 5 节 交付前的自检：三查一签](https://yuan20050830.github.io/ai-course/lessons/L05.html) — 数字对原文，结论有出处，发出去你签字（方法卡：三查一签卡，6.7 分钟）
+
+### 模块二 · 职场高频交付
+方案、汇报、周报、纪要、调研报告、表格与数据
+
+- [第 6 节 写方案：从一页纸到完整提案](https://yuan20050830.github.io/ai-course/lessons/L06.html) — 先写一页纸，再写十页（方法卡：一页纸骨架卡，7.1 分钟）
+- [第 7 节 汇报与周报：三行看懂进展](https://yuan20050830.github.io/ai-course/lessons/L07.html) — 变了什么、卡在哪、要什么（方法卡：三行汇报卡，6.9 分钟）
+- [第 8 节 从会议纪要到待办](https://yuan20050830.github.io/ai-course/lessons/L08.html) — 已定的、待办的、没定的（方法卡：三段纪要卡，6 分钟）
+- [第 9 节 调研报告：先骨架，再证据，再结论](https://yuan20050830.github.io/ai-course/lessons/L09.html) — 先骨架，再证据，再结论（方法卡：调研报告骨架卡，6.8 分钟）
+- [第 10 节 表格与数据：算清楚，讲明白](https://yuan20050830.github.io/ai-course/lessons/L10.html) — 先定口径，再算数（方法卡：表格与数据卡，6.2 分钟）
+
+### 模块三 · 从活到产品
+盘点、交付物、定价、接单话术、交付与验收
+
+- [第 11 节 盘点：哪些活，别人愿意付钱](https://yuan20050830.github.io/ai-course/lessons/L11.html) — 先翻抽屉，再看风向（方法卡：三圈盘点卡，6.5 分钟）
+- [第 12 节 把方法做成可交付物](https://yuan20050830.github.io/ai-course/lessons/L12.html) — 把方法装进壳里，别人拿得走（方法卡：交付物五步卡，6.8 分钟）
+- [第 13 节 定价与报价：按交付物，不按小时](https://yuan20050830.github.io/ai-course/lessons/L13.html) — 按交付物定价，不按小时（方法卡：三档报价单，6.5 分钟）
+- [第 14 节 接单话术：边界怎么划](https://yuan20050830.github.io/ai-course/lessons/L14.html) — 先问清，再答应（方法卡：接单四句话卡，6.2 分钟）
+- [第 15 节 交付与验收](https://yuan20050830.github.io/ai-course/lessons/L15.html) — 成品、说明、验收单，一样都不能少（方法卡：交付三件套清单，5.8 分钟）
+
+### 模块四 · 开始变现
+获客、案例、边界、复购与提价、一个月复盘
+
+- [第 16 节 第一批客户，从哪来](https://yuan20050830.github.io/ai-course/lessons/L16.html) — 先开口，再谈转介绍（方法卡：三层人脉卡，5.4 分钟）
+- [第 17 节 把案例写成作品](https://yuan20050830.github.io/ai-course/lessons/L17.html) — 谁的问题、我做的、结果（方法卡：一页纸案例卡，5.8 分钟）
+- [第 18 节 小单也要说清的边界](https://yuan20050830.github.io/ai-course/lessons/L18.html) — 范围、轮数、交付、钱，四样先说（方法卡：小单四件事卡，5.5 分钟）
+- [第 19 节 复购与提价：靠什么让人回头](https://yuan20050830.github.io/ai-course/lessons/L19.html) — 省心、有用、记得你（方法卡：回头三问卡，5.9 分钟）
+- [第 20 节 一个月复盘：值不值，一眼看见](https://yuan20050830.github.io/ai-course/lessons/L20.html) — 一个月翻一遍，值不值一眼看见（方法卡：月度复盘表，6.1 分钟）
+
+## 番外篇
+- [番外 · 什么是 Skill？怎么把它装进你的 AI](https://yuan20050830.github.io/ai-course/lessons/X01.html) — Skill 是给 AI 的岗位手册（6.5 分钟，长课模板）
+
+## 千技技能包（¥19.9，一次买断，附学习交流群）
+https://yuan20050830.github.io/ai-course/skills.html
+- 1 个总技能（SKILL.md，14 个场景的路由表）+ 14 个生活场景包（做饭/健身/睡眠/看病/出行/买东西/家务/猫狗植物/育儿/穿搭/钱/学习求职/日程/社交）+ 1000 条技能索引（源自开源生态 622 个仓库的筛选与编排）。
+- 买的是筛选和编排，不是 1000 份代码；一次买断、永久有效、更新免费。
