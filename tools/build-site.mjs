@@ -644,6 +644,16 @@ write('llms.txt', llms)
     if (!SHARE_Q) return clean
     return clean.replace(baseRe, (m, p) => SITE_BASE + p + SHARE_Q)
   }
+  // 手写页 labs/skills 的 canonical 和 og:url 也要跟随当前发布地址（不能写死 WorkBuddy 域名）
+  const fixHead = (rel, url) => {
+    const fp = path.join(SITE_DIR, rel)
+    let t = fs.readFileSync(fp, 'utf8')
+    t = t.replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${url}">`)
+    t = t.replace(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${url}">`)
+    fs.writeFileSync(fp, t)
+  }
+  fixHead('labs.html', SITE_BASE + 'labs.html')
+  fixHead('skills.html', SITE_BASE + 'skills.html')
   const files = ['index.html', 'skills.html', 'sitemap.xml', 'llms.txt', ...eps.map(e => `lessons/${e.id}.html`), ...longs.map(L => `lessons/${L.id}.html`), ...(extraLong ? ['lessons/X01.html'] : [])]
   for (const rel of files) { const fp = path.join(SITE_DIR, rel); fs.writeFileSync(fp, addShare(fs.readFileSync(fp, 'utf8'))) }
   // labs.html 是手写页：把旧 github.io 占位换成线上地址（addShare 会去重码）

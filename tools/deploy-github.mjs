@@ -123,6 +123,11 @@ if (build.status !== 0) { console.error('构建失败'); process.exit(1) }
 const idx = fs.readFileSync(path.join(SITE_DIR, 'index.html'), 'utf8')
 if (!idx.includes(`<link rel="canonical" href="${BASE}">`)) { console.error('构建结果 canonical 不对，停'); process.exit(1) }
 if (idx.includes('sharecode=')) { console.error('构建结果里仍有 sharecode，停'); process.exit(1) }
+for (const [rel, url] of [['labs.html', BASE + 'labs.html'], ['skills.html', BASE + 'skills.html']]) {
+  const t = fs.readFileSync(path.join(SITE_DIR, rel), 'utf8')
+  if (!t.includes(`<link rel="canonical" href="${url}">`)) { console.error(`构建结果 ${rel} canonical 不对，停`); process.exit(1) }
+  if (t.includes('sharecode=')) { console.error(`构建结果 ${rel} 里仍有 sharecode，停`); process.exit(1) }
+}
 if (!fs.existsSync(path.join(SITE_DIR, '.nojekyll'))) fs.writeFileSync(path.join(SITE_DIR, '.nojekyll'), '')
 
 // 4) git 提交
