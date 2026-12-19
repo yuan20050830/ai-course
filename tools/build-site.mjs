@@ -94,6 +94,7 @@ const write = (rel, html) => { const p = path.join(SITE_DIR, rel); fs.mkdirSync(
 /* ---------------- 公共片段 ---------------- */
 const HEAD_JS = `<script>document.documentElement.classList.add('js')</script>`
 const ANALYTICS = `<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>`
+const INSIGHTS = `<script async src="https://qianji-insights.app.workbuddy.host/track.js?sharecode=DE6VBHSFU4" data-site="course"></script>`
 const FAVICON = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f6fd0'/%3E%3Ctext x='32' y='45' font-size='36' font-weight='700' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E景%3C/text%3E%3C/svg%3E`
 const ARROW = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`
 const PLAY = `<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>`
@@ -177,6 +178,7 @@ const indexHtml = `<!DOCTYPE html>
 <link rel="stylesheet" href="assets/site/site.css">
 <script type="application/ld+json">${homeJson}</script>
 ${ANALYTICS}
+${INSIGHTS}
 ${HEAD_JS}
 </head>
 <body class="page-home">
@@ -188,7 +190,7 @@ ${HEAD_JS}
       <a href="#route">学习路线</a>
       <a href="#intro">入门课 99 集</a>
       <a href="#long">工作流实战</a>
-      <a href="skills.html">千技技能包</a>
+      <a href="skills.html" data-qj-event="go_skills" data-qj-label="home_nav">千技技能包</a>
       <a href="labs.html#/labs">互动实验</a>
     </nav>
     <div class="top-actions">
@@ -284,8 +286,8 @@ ${epCards}
   <section class="section tight" id="qianji">
     <div class="wrap">
       <div class="band qianji" data-reveal>
-        <div><h3>想要现成的 1000 个 AI 技能？</h3><p>千技技能包：1 个总技能 + 14 个生活场景包，让 AI 知道什么时候该用哪一条。¥19.9 一次买断，附学习交流群。</p></div>
-        <div class="lab-row"><a class="btn primary sm" href="skills.html">看看千技技能包 · ¥19.9</a><a class="btn ghost sm" href="lessons/X01.html">先看番外：什么是 Skill</a></div>
+        <div><h3>想要现成的 1000 个 AI 技能？</h3><p>千技技能包：1 个总技能 + 14 个生活场景包，让 AI 知道什么时候该用哪一条。一次买断，开卖后前 7 天创始价 ¥19.9，之后标准价 ¥39.9；先免费进群了解购买方式。</p></div>
+        <div class="lab-row"><a class="btn primary sm" href="skills.html" data-qj-event="buy_click" data-qj-label="home_band">看看千技技能包</a><a class="btn ghost sm" href="lessons/X01.html" data-qj-event="go_x01" data-qj-label="home_band">先看番外：什么是 Skill</a></div>
       </div>
     </div>
   </section>
@@ -349,6 +351,7 @@ function introPage(e, prev, next, siblings) {
 <link rel="stylesheet" href="../assets/site/site.css">
 <script type="application/ld+json">${json}</script>
 ${ANALYTICS}
+${INSIGHTS}
 ${HEAD_JS}
 </head>
 <body class="page-lesson">
@@ -482,6 +485,7 @@ function longPage(L, prev, next, sibs) {
 <link rel="stylesheet" href="../assets/site/site.css">
 <script type="application/ld+json">${json}</script>
 ${ANALYTICS}
+${INSIGHTS}
 ${HEAD_JS}
 </head>
 <body class="page-lesson">
@@ -557,7 +561,7 @@ ${checks}
         ${prevLink}
         ${nextLink}
       </div>
-      <a class="soft-cta" href="../skills.html"><div><b>想要现成的 1000 个 AI 技能？</b><span>千技技能包：1 个总技能 + 14 个生活场景包，¥19.9 一次买断，附学习交流群。</span></div><em>去看看 →</em></a>
+      <a class="soft-cta" href="../skills.html" data-qj-event="buy_click" data-qj-label="lesson_soft_cta"><div><b>想要现成的 1000 个 AI 技能？</b><span>千技技能包：1 个总技能 + 14 个生活场景包；一次买断，开卖后前 7 天创始价 ¥19.9，之后标准价 ¥39.9。先免费进群了解。</span></div><em>去看看 →</em></a>
     </div>
 
     <aside class="side">
@@ -606,6 +610,9 @@ if (extraLong) {
   let h = longPage(extraLong, null, null, [])
   h = h.split('lessons/L21.html').join('lessons/X01.html')
   h = h.replace('<title>番外 ·', '<title>番外篇 ·')
+  const legacyNote = `<div class="panel" style="margin:14px 0 0;border-color:#f0d9b5;background:#fffaf2"><div style="font-size:13px;line-height:1.8;color:#6b5a3e"><b>口径更新说明：</b>本集《什么是 Skill》录制于早期，片中对千技价格、群与交付方式的口头说明已过时，请按现行规则：一次买断，当前版本长期可用；只要千技还在销售，持续做兼容性维护与内容补充，已购用户免费拿千技后续更新。开卖后前 7×24 小时创始价 ¥19.9，到点恢复标准价 ¥39.9，不延期；公开页不收款，先免费加入「原一景AI交流群」了解，个人微信人工确认收款后由原一景人工发 zip、兑换码和付费群「千技共学群」入口（人工时段每天约 60–90 分钟，两个固定时段，不承诺秒回）。以 <a href="../skills.html" style="color:#2f6fd0">《千技技能包》说明页</a> 为准。</div></div>`
+  h = h.replace('  <div class="player-box">', legacyNote + '  <div class="player-box">', 1)
+  h = h.replace('它是一次买断的，永久有效，后续更新免费；还建了一个学习交流群，付款之后可以进。', '（口径已更新：一次买断，当前版本长期可用；销售期间持续维护与补充更新，已购用户免费拿千技后续更新；现设免费的「原一景AI交流群」与只对买家开放的「千技共学群」，详见上方说明。）')
   write('lessons/X01.html', h)
 }
 
@@ -631,14 +638,15 @@ for (const m of MODULES) {
   for (const L of m.items) llms += `- [${L.no} ${L.title}](${SITE_BASE}lessons/${L.id}.html) — ${L.core}（方法卡：${L.cardTitle}，${min1(L.dur)}）\n`
 }
 if (extraLong) llms += `\n## 番外篇\n- [番外 · ${extraLong.title}](${SITE_BASE}lessons/X01.html) — ${extraLong.core}（${min1(extraLong.dur)}，长课模板）\n`
-llms += `\n## 千技技能包（¥19.9，一次买断，附学习交流群）\n${SITE_BASE}skills.html\n- 1 个总技能（SKILL.md，14 个场景的路由表）+ 14 个生活场景包（做饭/健身/睡眠/看病/出行/买东西/家务/猫狗植物/育儿/穿搭/钱/学习求职/日程/社交）+ 1000 条技能索引（源自开源生态 622 个仓库的筛选与编排）。\n- 买的是筛选和编排，不是 1000 份代码；一次买断、永久有效、更新免费。\n`
+llms += `\n## 千技技能包（一次买断 · 人工确认收款）\n${SITE_BASE}skills.html\n- 1 个总技能（SKILL.md，14 个场景的路由表）+ 14 个生活场景包（做饭/健身/睡眠/看病/出行/买东西/家务/猫狗植物/育儿/穿搭/钱/学习求职/日程/社交）+ 1000 条技能索引（逐条筛选、按 14 个生活场景归类与编排）。\n- 一次买断：开卖后前 7×24 小时创始价 ¥19.9，到点恢复标准价 ¥39.9，不延期；开卖前为预告状态。\n- 购买方式：公开页不挂支付入口，先免费加入「原一景AI交流群」了解；自愿购买后由原一景个人微信人工确认收款，再人工发技能包 zip、兑换码和付费群「千技共学群」入口。\n`
 write('llms.txt', llms)
 
 /* ---------------- 给绝对 URL 统一补 ?sharecode=（幂等：先剥旧码再补） ---------------- */
 {
   const baseEsc = SITE_BASE.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
   const baseRe = new RegExp(baseEsc + '([A-Za-z0-9_\\-./]*)(?=[\\s"\'<>)\\]])', 'g')
-  const stripShare = (t) => t.replace(/\?sharecode=[A-Za-z0-9]+/g, '')
+  const siteShareRe = new RegExp(baseEsc + '([A-Za-z0-9_\\-./]*)\\?sharecode=[A-Za-z0-9]+', 'g')
+  const stripShare = (t) => t.replace(siteShareRe, (m, p) => SITE_BASE + p)
   const addShare = (text) => {
     const clean = stripShare(text)
     if (!SHARE_Q) return clean
