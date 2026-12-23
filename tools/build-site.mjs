@@ -1,4 +1,4 @@
-// 原一景的 AI 课 · 静态站点生成器 v2
+// 景盖 AI 课 · 静态站点生成器 v2
 // 用法：node tools/build-site.mjs          （生成 index.html + lessons/*.html + sitemap.xml + llms.txt）
 // 数据源：assets/data.js（99 集入门课）+ ../动画工程/课程/L01..L20.json（工作流实战课）
 // 说明：SITE_BASE 是发布域名；还没定发布地址时先用占位，定了改这一行重跑即可。
@@ -100,7 +100,7 @@ const ARROW = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" strok
 const PLAY = `<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>`
 
 function logo(href, small) {
-  return `<a class="brand" href="${href}"><span class="brand-logo" aria-hidden="true">景</span><span>原一景的 AI 课${small ? `<small>${small}</small>` : ''}</span></a>`
+  return `<a class="brand" href="${href}"><span class="brand-logo" aria-hidden="true">景</span><span>景盖 AI 课${small ? `<small>${small}</small>` : ''}</span></a>`
 }
 
 /* ---------------- 首页 ---------------- */
@@ -153,9 +153,9 @@ const totalMin = Math.round(TOTAL_SEC / 60)
 const homeJson = JSON.stringify({
   '@context': 'https://schema.org',
   '@graph': [
-    { '@type': 'WebSite', '@id': SITE_BASE + '#website', name: '原一景的 AI 课', url: SITE_BASE, inLanguage: 'zh-CN', description: '免费 AI 动画课：99 集 AI 入门课 + 20 节 AI 工作流实战课，共 119 节。' },
-    { '@type': 'Course', '@id': SITE_BASE + '#intro', name: '原一景的 AI 入门课（99 集）', description: '从认识 AI 到编程开发的 99 集免费动画课', provider: { '@type': 'Person', name: '原一景' }, isAccessibleForFree: true, inLanguage: 'zh-CN', url: SITE_BASE + '#intro', hasPart: eps.slice(0, 3).map(e => ({ '@type': 'VideoObject', name: `第 ${e.num} 课 · ${e.subject}`, url: `${SITE_BASE}lessons/${e.id}.html` })) },
-    { '@type': 'Course', '@id': SITE_BASE + '#long', name: 'AI 工作流实战课（20 节）', description: '从职场工作流到变现副业的 20 节长视频系统课', provider: { '@type': 'Person', name: '原一景' }, isAccessibleForFree: true, inLanguage: 'zh-CN', url: SITE_BASE + '#long', hasPart: longs.slice(0, 3).map(L => ({ '@type': 'VideoObject', name: `${L.no} · ${L.title}`, url: `${SITE_BASE}lessons/${L.id}.html` })) },
+    { '@type': 'WebSite', '@id': SITE_BASE + '#website', name: '景盖 AI 课', url: SITE_BASE, inLanguage: 'zh-CN', description: '免费 AI 动画课：99 集 AI 入门课 + 20 节 AI 工作流实战课，共 119 节。' },
+    { '@type': 'Course', '@id': SITE_BASE + '#intro', name: '景盖 AI 入门课（99 集）', description: '从认识 AI 到编程开发的 99 集免费动画课', provider: { '@type': 'Person', name: '景盖' }, isAccessibleForFree: true, inLanguage: 'zh-CN', url: SITE_BASE + '#intro', hasPart: eps.slice(0, 3).map(e => ({ '@type': 'VideoObject', name: `第 ${e.num} 课 · ${e.subject}`, url: `${SITE_BASE}lessons/${e.id}.html` })) },
+    { '@type': 'Course', '@id': SITE_BASE + '#long', name: 'AI 工作流实战课（20 节）', description: '从职场工作流到变现副业的 20 节长视频系统课', provider: { '@type': 'Person', name: '景盖' }, isAccessibleForFree: true, inLanguage: 'zh-CN', url: SITE_BASE + '#long', hasPart: longs.slice(0, 3).map(L => ({ '@type': 'VideoObject', name: `${L.no} · ${L.title}`, url: `${SITE_BASE}lessons/${L.id}.html` })) },
   ],
 })
 
@@ -164,11 +164,11 @@ const indexHtml = `<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>原一景的 AI 课 · 119 节免费 AI 动画课（入门 99 集 + 工作流实战 20 节）</title>
-<meta name="description" content="原一景的 AI 课：99 集 AI 入门动画课 + 20 节 AI 工作流实战课，共 119 节免费观看。从认识 AI、提示词，到自动化、智能体，再到把活交出去、变成钱。每集附练习卡或方法卡，无付费墙。">
+<title>景盖 AI 课 · 119 节免费 AI 动画课（入门 99 集 + 工作流实战 20 节）</title>
+<meta name="description" content="景盖 AI 课：99 集 AI 入门动画课 + 20 节 AI 工作流实战课，共 119 节免费观看。从认识 AI、提示词，到自动化、智能体，再到把活交出去、变成钱。每集附练习卡或方法卡，无付费墙。">
 <meta name="theme-color" content="#f4f8fd">
 <link rel="canonical" href="${SITE_BASE}">
-<meta property="og:title" content="原一景的 AI 课 · 119 节免费 AI 动画课">
+<meta property="og:title" content="景盖 AI 课 · 119 节免费 AI 动画课">
 <meta property="og:description" content="99 集入门 + 20 节实战：从认识 AI，到能交活、能变现。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${SITE_BASE}">
@@ -286,7 +286,7 @@ ${epCards}
   <section class="section tight" id="qianji">
     <div class="wrap">
       <div class="band qianji" data-reveal>
-        <div><h3>想要现成的 1000 个 AI 技能？</h3><p>千技技能包：1 个总技能 + 14 个生活场景包，让 AI 知道什么时候该用哪一条。一次买断，开卖后前 7 天创始价 ¥19.9，之后标准价 ¥39.9；先免费进群了解购买方式。</p></div>
+        <div><h3>想要现成的 1000 个 AI 技能？</h3><p>千技技能包：1 个总技能 + 14 个生活场景包，让 AI 知道什么时候该用哪一条。一次买断，开卖后前 7 天创始价 ¥19.9，之后标准价 ¥39.9；开卖后可在购买页一键付款，也欢迎先进免费群了解。</p></div>
         <div class="lab-row"><a class="btn primary sm" href="skills.html" data-qj-event="buy_click" data-qj-label="home_band">看看千技技能包</a><a class="btn ghost sm" href="lessons/X01.html" data-qj-event="go_x01" data-qj-label="home_band">先看番外：什么是 Skill</a></div>
       </div>
     </div>
@@ -297,7 +297,7 @@ ${epCards}
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <div class="foot-brand"><span class="brand-logo" aria-hidden="true" style="width:28px;height:28px;border-radius:9px;font-size:15px">景</span>原一景的 AI 课</div>
+        <div class="foot-brand"><span class="brand-logo" aria-hidden="true" style="width:28px;height:28px;border-radius:9px;font-size:15px">景</span>景盖 AI 课</div>
         <p class="foot-note">两门免费动画课：99 集 AI 入门课 + 20 节 AI 工作流实战课。课程免费观看，不设付费墙；学习进度与练习内容只保存在你的浏览器本地。</p>
       </div>
       <div class="foot-col"><h4>课程</h4><a href="lessons/01.html">入门课 · 第 1 课</a><a href="lessons/L01.html">实战课 · 第 1 节</a><a href="#route">学习路线</a></div>
@@ -315,11 +315,11 @@ ${epCards}
 /* ---------------- 单集页（入门课） ---------------- */
 function introPage(e, prev, next, siblings) {
   const st = e.stage
-  const desc = `${e.core}。${(e.points || []).join('；')}。原一景 AI 入门课第 ${e.num} 集，${cnDur(e.duration)}，附讲稿全文与练习卡。`
+  const desc = `${e.core}。${(e.points || []).join('；')}。景盖 AI 入门课第 ${e.num} 集，${cnDur(e.duration)}，附讲稿全文与练习卡。`
   const json = JSON.stringify({
     '@context': 'https://schema.org', '@graph': [
-      { '@type': 'VideoObject', name: `第 ${e.num} 课 · ${e.subject}`, description: desc, thumbnailUrl: [`${SITE_BASE}assets/covers/${e.id}.jpg`], uploadDate: '2026-12-16T08:00:00+08:00', duration: isoDur(e.duration), url: `${SITE_BASE}lessons/${e.id}.html`, embedUrl: `${SITE_BASE}lessons/${e.id}.html`, inLanguage: 'zh-CN', isFamilyFriendly: true, publisher: { '@type': 'Person', name: '原一景' }, partOfSeries: { '@type': 'Course', name: '原一景的 AI 入门课', url: SITE_BASE + '#intro' } },
-      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: '原一景的 AI 课', item: SITE_BASE }, { '@type': 'ListItem', position: 2, name: `第 ${e.num} 课 · ${e.subject}`, item: `${SITE_BASE}lessons/${e.id}.html` }] },
+      { '@type': 'VideoObject', name: `第 ${e.num} 课 · ${e.subject}`, description: desc, thumbnailUrl: [`${SITE_BASE}assets/covers/${e.id}.jpg`], uploadDate: '2026-12-16T08:00:00+08:00', duration: isoDur(e.duration), url: `${SITE_BASE}lessons/${e.id}.html`, embedUrl: `${SITE_BASE}lessons/${e.id}.html`, inLanguage: 'zh-CN', isFamilyFriendly: true, publisher: { '@type': 'Person', name: '景盖' }, partOfSeries: { '@type': 'Course', name: '景盖 AI 入门课', url: SITE_BASE + '#intro' } },
+      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: '景盖 AI 课', item: SITE_BASE }, { '@type': 'ListItem', position: 2, name: `第 ${e.num} 课 · ${e.subject}`, item: `${SITE_BASE}lessons/${e.id}.html` }] },
     ],
   })
   const points = (e.points || []).map((p, i) => `<div class="pt"><b>${i + 1}</b><span>${esc(p)}</span></div>`).join('')
@@ -338,10 +338,10 @@ function introPage(e, prev, next, siblings) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>第 ${e.num} 课 · ${esc(e.subject)}｜原一景的 AI 课</title>
+<title>第 ${e.num} 课 · ${esc(e.subject)}｜景盖 AI 课</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${SITE_BASE}lessons/${e.id}.html">
-<meta property="og:title" content="第 ${e.num} 课 · ${esc(e.subject)}｜原一景的 AI 课">
+<meta property="og:title" content="第 ${e.num} 课 · ${esc(e.subject)}｜景盖 AI 课">
 <meta property="og:description" content="${esc(e.core)} · ${esc(desc)}">
 <meta property="og:type" content="video.episode">
 <meta property="og:url" content="${SITE_BASE}lessons/${e.id}.html">
@@ -370,7 +370,7 @@ ${HEAD_JS}
 </header>
 
 <main class="lwrap">
-  <nav class="crumb" aria-label="面包屑"><a href="../index.html">原一景的 AI 课</a><span>/</span><a href="../index.html#intro">入门课</a><span>/</span><b>第 ${e.num} 课 · ${esc(st.name)}</b></nav>
+  <nav class="crumb" aria-label="面包屑"><a href="../index.html">景盖 AI 课</a><span>/</span><a href="../index.html#intro">入门课</a><span>/</span><b>第 ${e.num} 课 · ${esc(st.name)}</b></nav>
   <div class="lhead">
     <span class="l-k">入门课 · ${esc(st.name)} · 阶段 ${st.no}</span>
     <h1>第 ${e.num} 课 · ${esc(e.subject)}</h1>
@@ -438,7 +438,7 @@ ${checks}
 <div class="sticky-next">${stickyPrev}${stickyNext}</div>
 
 <footer class="site-footer">
-  <div class="wrap foot-note">原一景的 AI 课 · 入门课第 ${e.num} 集。片中旁白为 AI 合成配音；播放器与动画渲染代码参考自 zarockfat/zhanggungun-ai-course（MIT，保留署名）。案例为教学示意。学习进度只保存在你的浏览器本地。</div>
+  <div class="wrap foot-note">景盖 AI 课 · 入门课第 ${e.num} 集。片中旁白为 AI 合成配音；播放器与动画渲染代码参考自 zarockfat/zhanggungun-ai-course（MIT，保留署名）。案例为教学示意。学习进度只保存在你的浏览器本地。</div>
 </footer>
 
 <script>window.__LESSON={id:${JSON.stringify(e.id)},kind:'intro'};</script>
@@ -452,8 +452,8 @@ function longPage(L, prev, next, sibs) {
   const desc = `${L.core}。${L.no}，${L.modNo} · ${L.modName}，${min1(L.dur)}，附方法卡「${L.cardTitle}」与完整讲稿。`
   const json = JSON.stringify({
     '@context': 'https://schema.org', '@graph': [
-      { '@type': 'VideoObject', name: `${L.no} · ${L.title}`, description: desc, thumbnailUrl: [`${SITE_BASE}assets/long/covers/${L.id}.jpg`], uploadDate: '2026-12-18T12:00:00+08:00', duration: isoDur(L.dur), url: `${SITE_BASE}lessons/${L.id}.html`, embedUrl: `${SITE_BASE}lessons/${L.id}.html`, inLanguage: 'zh-CN', isFamilyFriendly: true, publisher: { '@type': 'Person', name: '原一景' }, partOfSeries: { '@type': 'Course', name: 'AI 工作流实战课', url: SITE_BASE + '#long' } },
-      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: '原一景的 AI 课', item: SITE_BASE }, { '@type': 'ListItem', position: 2, name: 'AI 工作流实战课', item: SITE_BASE + '#long' }, { '@type': 'ListItem', position: 3, name: `${L.no} · ${L.title}`, item: `${SITE_BASE}lessons/${L.id}.html` }] },
+      { '@type': 'VideoObject', name: `${L.no} · ${L.title}`, description: desc, thumbnailUrl: [`${SITE_BASE}assets/long/covers/${L.id}.jpg`], uploadDate: '2026-12-18T12:00:00+08:00', duration: isoDur(L.dur), url: `${SITE_BASE}lessons/${L.id}.html`, embedUrl: `${SITE_BASE}lessons/${L.id}.html`, inLanguage: 'zh-CN', isFamilyFriendly: true, publisher: { '@type': 'Person', name: '景盖' }, partOfSeries: { '@type': 'Course', name: 'AI 工作流实战课', url: SITE_BASE + '#long' } },
+      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: '景盖 AI 课', item: SITE_BASE }, { '@type': 'ListItem', position: 2, name: 'AI 工作流实战课', item: SITE_BASE + '#long' }, { '@type': 'ListItem', position: 3, name: `${L.no} · ${L.title}`, item: `${SITE_BASE}lessons/${L.id}.html` }] },
     ],
   })
   const copyText = `${L.cardTitle}\n` + L.cardRows.map((r, i) => `${i + 1}. ${r}`).join('\n')
@@ -472,7 +472,7 @@ function longPage(L, prev, next, sibs) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(L.no)} · ${esc(L.title)}｜AI 工作流实战课｜原一景的 AI 课</title>
+<title>${esc(L.no)} · ${esc(L.title)}｜AI 工作流实战课｜景盖 AI 课</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${SITE_BASE}lessons/${L.id}.html">
 <meta property="og:title" content="${esc(L.no)} · ${esc(L.title)}｜AI 工作流实战课">
@@ -504,7 +504,7 @@ ${HEAD_JS}
 </header>
 
 <main class="lwrap">
-  <nav class="crumb" aria-label="面包屑"><a href="../index.html">原一景的 AI 课</a><span>/</span><a href="../index.html#long">工作流实战课</a><span>/</span><b>${esc(L.no)} · ${esc(L.modName)}</b></nav>
+  <nav class="crumb" aria-label="面包屑"><a href="../index.html">景盖 AI 课</a><span>/</span><a href="../index.html#long">工作流实战课</a><span>/</span><b>${esc(L.no)} · ${esc(L.modName)}</b></nav>
   <div class="lhead">
     <span class="l-k longk">实战课 · ${esc(L.modNo)} · ${esc(L.modName)}</span>
     <h1>${esc(L.no)} · ${esc(L.title)}</h1>
@@ -561,7 +561,7 @@ ${checks}
         ${prevLink}
         ${nextLink}
       </div>
-      <a class="soft-cta" href="../skills.html" data-qj-event="buy_click" data-qj-label="lesson_soft_cta"><div><b>想要现成的 1000 个 AI 技能？</b><span>千技技能包：1 个总技能 + 14 个生活场景包；一次买断，开卖后前 7 天创始价 ¥19.9，之后标准价 ¥39.9。先免费进群了解。</span></div><em>去看看 →</em></a>
+      <a class="soft-cta" href="../skills.html" data-qj-event="buy_click" data-qj-label="lesson_soft_cta"><div><b>想要现成的 1000 个 AI 技能？</b><span>千技技能包：1 个总技能 + 14 个生活场景包；一次买断，开卖后前 7 天创始价 ¥19.9，之后标准价 ¥39.9。开卖后可在线一键付款，也欢迎先进免费群了解。</span></div><em>去看看 →</em></a>
     </div>
 
     <aside class="side">
@@ -584,7 +584,7 @@ ${sideLinks}
 <div class="sticky-next">${stickyPrev}${stickyNext}</div>
 
 <footer class="site-footer">
-  <div class="wrap foot-note">原一景的 AI 课 · AI 工作流实战课 ${esc(L.no)}。片中旁白为 AI 合成配音；播放器与动画渲染代码参考自 zarockfat/zhanggungun-ai-course（MIT，保留署名）。案例与话术为教学示意。学习进度只保存在你的浏览器本地。</div>
+  <div class="wrap foot-note">景盖 AI 课 · AI 工作流实战课 ${esc(L.no)}。片中旁白为 AI 合成配音；播放器与动画渲染代码参考自 zarockfat/zhanggungun-ai-course（MIT，保留署名）。案例与话术为教学示意。学习进度只保存在你的浏览器本地。</div>
 </footer>
 
 <script>window.__LESSON={id:${JSON.stringify(L.id)},kind:'long'};</script>
@@ -610,9 +610,9 @@ if (extraLong) {
   let h = longPage(extraLong, null, null, [])
   h = h.split('lessons/L21.html').join('lessons/X01.html')
   h = h.replace('<title>番外 ·', '<title>番外篇 ·')
-  const legacyNote = `<div class="panel" style="margin:14px 0 0;border-color:#f0d9b5;background:#fffaf2"><div style="font-size:13px;line-height:1.8;color:#6b5a3e"><b>口径更新说明：</b>本集《什么是 Skill》录制于早期，片中对千技价格、群与交付方式的口头说明已过时，请按现行规则：一次买断，当前版本长期可用；只要千技还在销售，持续做兼容性维护与内容补充，已购用户免费拿千技后续更新。开卖后前 7×24 小时创始价 ¥19.9，到点恢复标准价 ¥39.9，不延期；公开页不收款，先免费加入「原一景AI交流群」了解，个人微信人工确认收款后由原一景人工发 zip、兑换码和付费群「千技共学群」入口（人工时段每天约 60–90 分钟，两个固定时段，不承诺秒回）。以 <a href="../skills.html" style="color:#2f6fd0">《千技技能包》说明页</a> 为准。</div></div>`
+  const legacyNote = `<div class="panel" style="margin:14px 0 0;border-color:#f0d9b5;background:#fffaf2"><div style="font-size:13px;line-height:1.8;color:#6b5a3e"><b>口径更新说明：</b>本集《什么是 Skill》录制于早期，片中对千技价格、群与交付方式的口头说明已过时，请按现行规则：一次买断，当前版本长期可用；只要千技还在销售，持续做兼容性维护与内容补充，已购用户免费拿千技后续更新。开卖后前 7×24 小时创始价 ¥19.9，到点恢复标准价 ¥39.9，不延期；开卖并开放线上付款后，可在千技站购买页点「立即付款」进入 10 分钟专属付款页微信扫码，核对到账后付款页显示兑换码；未开放时可先免费加入「景盖AI交流群」了解或私聊景盖人工购买（人工时段每天约 60–90 分钟，两个固定时段，不承诺秒回）。以 <a href="../skills.html" style="color:#2f6fd0">《千技技能包》说明页</a> 为准。</div></div>`
   h = h.replace('  <div class="player-box">', legacyNote + '  <div class="player-box">', 1)
-  h = h.replace('它是一次买断的，永久有效，后续更新免费；还建了一个学习交流群，付款之后可以进。', '（口径已更新：一次买断，当前版本长期可用；销售期间持续维护与补充更新，已购用户免费拿千技后续更新；现设免费的「原一景AI交流群」与只对买家开放的「千技共学群」，详见上方说明。）')
+  h = h.replace('它是一次买断的，永久有效，后续更新免费；还建了一个学习交流群，付款之后可以进。', '（口径已更新：一次买断，当前版本长期可用；销售期间持续维护与补充更新，已购用户免费拿千技后续更新；现设免费的「景盖AI交流群」与只对买家开放的「千技共学群」，详见上方说明。）')
   write('lessons/X01.html', h)
 }
 
@@ -627,7 +627,7 @@ const urls = [
 ]
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${u.loc}</loc><lastmod>${TODAY}</lastmod><priority>${u.pri}</priority></url>`).join('\n')}\n</urlset>\n`)
 
-let llms = `# 原一景的 AI 课\n> 免费 AI 动画课：99 集 AI 入门课 + 20 节 AI 工作流实战课，共 119 节，约 ${Math.round(TOTAL_SEC / 60)} 分钟。从认识 AI 到编程开发，再到职场工作流与变现；每集附练习卡或方法卡。全部免费、无付费墙。\n\n- [课程首页](${SITE_BASE})\n- [站点地图](${SITE_BASE}sitemap.xml)\n\n## 入门课 · 99 集（每集约 1 分半，配练习卡）\n`
+let llms = `# 景盖 AI 课\n> 免费 AI 动画课：99 集 AI 入门课 + 20 节 AI 工作流实战课，共 119 节，约 ${Math.round(TOTAL_SEC / 60)} 分钟。从认识 AI 到编程开发，再到职场工作流与变现；每集附练习卡或方法卡。全部免费、无付费墙。\n\n- [课程首页](${SITE_BASE})\n- [站点地图](${SITE_BASE}sitemap.xml)\n\n## 入门课 · 99 集（每集约 1 分半，配练习卡）\n`
 for (const s of STAGES) {
   llms += `\n### 阶段 ${s.no} · ${s.name}（第 ${s.from}–${s.to} 集，${s.to - s.from + 1} 课）\n${s.desc}。\n\n`
   for (const e of eps.filter(x => x.stage === s)) llms += `- [第 ${e.num} 课 ${e.subject}](${SITE_BASE}lessons/${e.id}.html) — ${e.core}\n`
@@ -638,7 +638,7 @@ for (const m of MODULES) {
   for (const L of m.items) llms += `- [${L.no} ${L.title}](${SITE_BASE}lessons/${L.id}.html) — ${L.core}（方法卡：${L.cardTitle}，${min1(L.dur)}）\n`
 }
 if (extraLong) llms += `\n## 番外篇\n- [番外 · ${extraLong.title}](${SITE_BASE}lessons/X01.html) — ${extraLong.core}（${min1(extraLong.dur)}，长课模板）\n`
-llms += `\n## 千技技能包（一次买断 · 人工确认收款）\n${SITE_BASE}skills.html\n- 1 个总技能（SKILL.md，14 个场景的路由表）+ 14 个生活场景包（做饭/健身/睡眠/看病/出行/买东西/家务/猫狗植物/育儿/穿搭/钱/学习求职/日程/社交）+ 1000 条技能索引（逐条筛选、按 14 个生活场景归类与编排）。\n- 一次买断：开卖后前 7×24 小时创始价 ¥19.9，到点恢复标准价 ¥39.9，不延期；开卖前为预告状态。\n- 购买方式：公开页不挂支付入口，先免费加入「原一景AI交流群」了解；自愿购买后由原一景个人微信人工确认收款，再人工发技能包 zip、兑换码和付费群「千技共学群」入口。\n`
+llms += `\n## 千技技能包（一次买断 · 开卖后可在线一键付款）\n${SITE_BASE}skills.html\n- 1 个总技能（SKILL.md，14 个场景的路由表）+ 14 个生活场景包（做饭/健身/睡眠/看病/出行/买东西/家务/猫狗植物/育儿/穿搭/钱/学习求职/日程/社交）+ 1000 条技能索引（逐条筛选、按 14 个生活场景归类与编排）。\n- 一次买断：开卖后前 7×24 小时创始价 ¥19.9，到点恢复标准价 ¥39.9，不延期；开卖前为预告状态。\n- 购买方式：开卖并开放线上付款时，在千技站购买页 https://qianji-skills.app.workbuddy.host/buy.html?sharecode=RC3MYSG763 点「立即付款」进入 10 分钟专属付款页，微信扫指定金额经营收款码；核对到账后付款页显示兑换码（自动核对未就绪或繁忙时转人工：每天约 60–90 分钟、两个固定时段，不承诺秒回）。未开放时可先免费加入「景盖AI交流群」了解或私聊景盖人工购买。\n`
 write('llms.txt', llms)
 
 /* ---------------- 给绝对 URL 统一补 ?sharecode=（幂等：先剥旧码再补） ---------------- */
@@ -663,11 +663,36 @@ write('llms.txt', llms)
   fixHead('labs.html', SITE_BASE + 'labs.html')
   fixHead('skills.html', SITE_BASE + 'skills.html')
   const files = ['index.html', 'skills.html', 'sitemap.xml', 'llms.txt', ...eps.map(e => `lessons/${e.id}.html`), ...longs.map(L => `lessons/${L.id}.html`), ...(extraLong ? ['lessons/X01.html'] : [])]
-  for (const rel of files) { const fp = path.join(SITE_DIR, rel); fs.writeFileSync(fp, addShare(fs.readFileSync(fp, 'utf8'))) }
+  // 站内相对链接/资源也补 sharecode（仅 WorkBuddy 目标；GitHub 版 SHARE_CODE='' 时不做）
+  const addShareRel = (text) => {
+    return text.replace(/(\b(?:href|src|poster)=["'])([^"']+)(["'])/g, (m, a, u, c) => {
+      if (!u || /^(?:[a-zA-Z][a-zA-Z0-9+.-]*:|\/\/|#)/.test(u)) return m
+      let hash = ''
+      const hi = u.indexOf('#')
+      if (hi >= 0) { hash = u.slice(hi); u = u.slice(0, hi) }
+      if (!u) return m
+      const qi = u.indexOf('?')
+      const basePath = qi >= 0 ? u.slice(0, qi) : u
+      let query = qi >= 0 ? u.slice(qi + 1) : ''
+      if (!SHARE_Q) {
+        if (!query) return m
+        const parts = query.split('&').filter(p => p && p.split('=')[0] !== 'sharecode')
+        return a + basePath + (parts.length ? '?' + parts.join('&') : '') + hash + c
+      }
+      if (/(?:^|&)sharecode=/.test(query)) return m
+      return a + basePath + '?' + (query ? query + '&' : '') + SHARE_Q.slice(1) + hash + c
+    })
+  }
+  for (const rel of files) {
+    const fp = path.join(SITE_DIR, rel)
+    let t = addShare(fs.readFileSync(fp, 'utf8'))
+    if (/\.html$/.test(rel)) t = addShareRel(t)
+    fs.writeFileSync(fp, t)
+  }
   // labs.html 是手写页：把旧 github.io 占位换成线上地址（addShare 会去重码）
   const lab = path.join(SITE_DIR, 'labs.html')
   let labText = fs.readFileSync(lab, 'utf8').split('https://yuan-yijing.github.io/ai-course/labs.html').join(SITE_BASE + 'labs.html')
-  fs.writeFileSync(lab, addShare(labText))
+  fs.writeFileSync(lab, addShareRel(addShare(labText)))
   console.log('sharecode 已附加：' + (SHARE_Q || '（无）'))
 }
 

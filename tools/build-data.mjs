@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url'
 
 const root = path.dirname(fileURLToPath(import.meta.url))       // 站点/tools
 const site = path.join(root, '..')
-const proj = path.join(site, '..')                             // 原一景AI生活课
+const proj = path.join(site, '..')                             // 景盖AI生活课
 const jsonDir = path.join(proj, '动画工程', '课程')
 
 const MODES = {
@@ -582,7 +582,7 @@ const labsForEp = { '03': 'lab-prompt', '04': 'lab-source' }
 for (const e of eps) if (labsForEp[e.id]) e.lab = labsForEp[e.id]
 
 const data = {
-  site: '原一景的 AI 入门课',
+  site: '景盖 AI 入门课',
   tagline: '一套免费的 AI 入门动画课',
   builtAt: new Date().toISOString().slice(0, 10),
   sourceNote: '播放器与动画渲染代码基于 zarockfat/zhanggungun-ai-course（MIT）',

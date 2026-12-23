@@ -1,4 +1,4 @@
-// 原一景的 AI 课 · GitHub Pages 一键上线脚本
+// 景盖 AI 课 · GitHub Pages 一键上线脚本
 // 用法（PowerShell / bash 均可，token 不要写进任何文件）：
 //   GH_TOKEN=github_pat_xxx node tools/deploy-github.mjs
 // 可选环境变量：
@@ -88,7 +88,7 @@ let repoRes = await api('GET', `/repos/${login}/${REPO}`)
 if (repoRes.status === 404) {
   const created = await api('POST', '/user/repos', {
     name: REPO,
-    description: '原一景的 AI 课：99 集 AI 入门动画课 + 20 节 AI 工作流实战课 + 番外《什么是 Skill》，免费在线看',
+    description: '景盖 AI 课：99 集 AI 入门动画课 + 20 节 AI 工作流实战课 + 番外《什么是 Skill》，免费在线看',
     homepage: `https://${login}.github.io/${REPO}/`,
     private: false,
     has_issues: true,
@@ -139,7 +139,7 @@ if (!fs.existsSync(gitDir)) {
   const cur = tryRun('git', ['rev-parse', '--abbrev-ref', 'HEAD'])
   if (cur.ok && cur.out !== 'main') run('git', ['checkout', '-B', 'main'])
 }
-run('git', ['config', 'user.name', '原一景'])
+run('git', ['config', 'user.name', '景盖'])
 run('git', ['config', 'user.email', `${login}@users.noreply.github.com`])
 run('git', ['config', 'core.autocrlf', 'false'])
 run('git', ['config', 'core.quotepath', 'false'])
@@ -151,7 +151,7 @@ else run('git', ['remote', 'add', 'origin', remoteUrl])
 run('git', ['add', '-A'])
 const dirty = tryRun('git', ['status', '--porcelain']).out
 if (dirty) {
-  run('git', ['commit', '-m', 'deploy: 原一景的 AI 课 静态站（GitHub Pages）'])
+  run('git', ['commit', '-m', 'deploy: 景盖 AI 课 静态站（GitHub Pages）'])
   log(`     已提交 ${dirty.split('\n').length} 个文件变更`)
 } else {
   log('     工作区无新变更')
