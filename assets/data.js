@@ -60,7 +60,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 42.033,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -80,7 +80,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 85.304,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -337,7 +337,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 45.841,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -357,7 +357,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 89.317,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -614,7 +614,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 48.389,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -634,7 +634,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 92.574,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -892,7 +892,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 50.568,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -912,7 +912,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 92.321,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -1170,7 +1170,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 42.644,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -1190,7 +1190,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 84.639,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -1447,7 +1447,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 44.498,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -1467,7 +1467,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 87.32,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -1724,7 +1724,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 43.121,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -1744,7 +1744,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 86.312,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -2001,7 +2001,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 41.514,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -2021,7 +2021,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 84.073,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -2278,7 +2278,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 45.524,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -2298,7 +2298,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 91.309,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -2555,7 +2555,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 44.865,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -2575,7 +2575,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 85.003,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -2832,7 +2832,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 45.761,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -2852,7 +2852,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 85.54,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -3109,7 +3109,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 45.227,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -3129,7 +3129,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 85.549,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -3386,7 +3386,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 44.067,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -3406,7 +3406,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 86.697,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -3663,7 +3663,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 43.338,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -3683,7 +3683,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 82.576,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -3940,7 +3940,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 40.999,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -3960,7 +3960,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 82.031,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -4217,7 +4217,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 44.557,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -4237,7 +4237,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 84.787,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -4494,7 +4494,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 47.379,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -4514,7 +4514,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 85.859,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -4771,7 +4771,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 42.896,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -4791,7 +4791,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 87.908,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -5048,7 +5048,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 45.241,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -5068,7 +5068,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 87.965,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -5325,7 +5325,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 45.652,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -5345,7 +5345,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 88.309,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -5602,7 +5602,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 48.303,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -5622,7 +5622,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 94.475,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -5879,7 +5879,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 46.407,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -5899,7 +5899,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 92.114,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -6156,7 +6156,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 43.507,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -6176,7 +6176,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 86.807,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -6433,7 +6433,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 46.938,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -6453,7 +6453,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 89.594,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -6710,7 +6710,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 48.044,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -6730,7 +6730,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 89.165,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -6987,7 +6987,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.233,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -7007,7 +7007,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 92.277,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -7264,7 +7264,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 48.44,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -7284,7 +7284,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 93.465,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -7541,7 +7541,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 44.682,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -7561,7 +7561,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 84.765,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -7818,7 +7818,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 48.812,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -7838,7 +7838,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 90.834,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -8095,7 +8095,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.306,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -8115,7 +8115,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 95.965,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -8372,7 +8372,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 45.677,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -8392,7 +8392,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 87.373,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -8649,7 +8649,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.399,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -8669,7 +8669,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 90.798,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -8926,7 +8926,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 43.987,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -8946,7 +8946,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 90.995,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -9203,7 +9203,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 47.128,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -9223,7 +9223,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 93.289,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -9480,7 +9480,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 47.149,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -9500,7 +9500,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 94.868,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -9757,7 +9757,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.194,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -9777,7 +9777,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 94.78,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -10034,7 +10034,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.009,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -10054,7 +10054,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 91.688,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -10311,7 +10311,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 50.575,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -10331,7 +10331,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 96.393,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -10588,7 +10588,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.313,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -10608,7 +10608,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 95.965,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -10865,7 +10865,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 51.551,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -10885,7 +10885,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 97.493,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -11142,7 +11142,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 47.018,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -11162,7 +11162,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 89.779,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -11419,7 +11419,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 46.961,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -11439,7 +11439,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 91.29,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -11696,7 +11696,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 52.666,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -11716,7 +11716,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 95.395,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -11973,7 +11973,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 45.603,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -11993,7 +11993,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 88.299,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -12250,7 +12250,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 43.348,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -12270,7 +12270,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 85.238,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -12527,7 +12527,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 44.807,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -12547,7 +12547,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 87.65,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -12804,7 +12804,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 48.431,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -12824,7 +12824,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 94.522,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -13081,7 +13081,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.737,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -13101,7 +13101,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 94.982,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -13358,7 +13358,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.64,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -13378,7 +13378,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 95.141,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -13635,7 +13635,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 48.899,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -13655,7 +13655,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 91.613,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -13912,7 +13912,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 47.213,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -13932,7 +13932,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 92.652,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -14189,7 +14189,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 46.911,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -14209,7 +14209,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 88.211,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -14466,7 +14466,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 48.323,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -14486,7 +14486,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 93.264,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -14743,7 +14743,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.469,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -14763,7 +14763,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 95.916,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -15020,7 +15020,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 46.467,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -15040,7 +15040,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 90.937,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -15297,7 +15297,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.595,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -15317,7 +15317,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 94.588,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -15574,7 +15574,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 50.261,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -15594,7 +15594,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 97.003,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -15851,7 +15851,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 45.957,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -15871,7 +15871,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 86.229,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -16128,7 +16128,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 46.544,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -16148,7 +16148,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 89.087,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -16405,7 +16405,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 47.265,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -16425,7 +16425,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 89.827,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -16682,7 +16682,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.498,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -16702,7 +16702,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 98.069,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -16959,7 +16959,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 46.231,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -16979,7 +16979,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 93.854,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -17236,7 +17236,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 44.752,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -17256,7 +17256,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 92.665,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -17513,7 +17513,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 45.965,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -17533,7 +17533,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 91.427,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -17790,7 +17790,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 41.319,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -17810,7 +17810,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 85.301,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -18067,7 +18067,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 51.377,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -18087,7 +18087,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 94.438,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -18344,7 +18344,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 46.091,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -18364,7 +18364,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 87.492,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -18621,7 +18621,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.231,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -18641,7 +18641,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 99.232,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -18898,7 +18898,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 45.459,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -18918,7 +18918,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 94.813,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -19175,7 +19175,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 46.502,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -19195,7 +19195,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 93.825,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -19452,7 +19452,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.854,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -19472,7 +19472,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 95.819,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -19729,7 +19729,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 44.67,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -19749,7 +19749,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 87.561,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -20006,7 +20006,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 47.977,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -20026,7 +20026,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 93.181,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -20283,7 +20283,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 44.607,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -20303,7 +20303,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 90.329,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -20560,7 +20560,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 51.498,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -20580,7 +20580,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 99.851,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -20837,7 +20837,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 46.526,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -20857,7 +20857,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 93.109,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -21114,7 +21114,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 47.211,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -21134,7 +21134,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 90.115,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -21391,7 +21391,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 44.728,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -21411,7 +21411,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 91.383,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -21668,7 +21668,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 48.959,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -21688,7 +21688,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 96.455,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -21945,7 +21945,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 46.623,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -21965,7 +21965,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 90.645,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -22222,7 +22222,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 48.371,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -22242,7 +22242,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 96.271,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -22499,7 +22499,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.791,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -22519,7 +22519,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 91.051,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -22776,7 +22776,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 45.785,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -22796,7 +22796,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 89.627,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -23053,7 +23053,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 43.821,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -23073,7 +23073,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 88.097,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -23330,7 +23330,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.285,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -23350,7 +23350,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 97.559,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -23607,7 +23607,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.615,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -23627,7 +23627,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 96.309,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -23884,7 +23884,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 48.737,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -23904,7 +23904,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 96.139,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -24161,7 +24161,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 53.79,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -24181,7 +24181,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 101.863,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -24438,7 +24438,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 44.455,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -24458,7 +24458,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 87.298,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -24715,7 +24715,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 46.64,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -24735,7 +24735,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 93.302,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -24992,7 +24992,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 42.62,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -25012,7 +25012,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 85.339,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -25269,7 +25269,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 46.595,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -25289,7 +25289,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 92.524,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -25546,7 +25546,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 52.355,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -25566,7 +25566,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 98.243,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -25823,7 +25823,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 45.945,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -25843,7 +25843,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 89.179,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -26100,7 +26100,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 42.895,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -26120,7 +26120,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 84.719,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -26377,7 +26377,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.549,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -26397,7 +26397,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 93.653,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -26654,7 +26654,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.749,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -26674,7 +26674,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 96.811,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -26931,7 +26931,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 49.131,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -26951,7 +26951,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 95.775,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [
@@ -27208,7 +27208,7 @@ window.COURSE = {
     {
      "scene": 5,
      "t": 51.318,
-     "label": "一景提醒"
+     "label": "景盖提醒"
     },
     {
      "scene": 6,
@@ -27228,7 +27228,7 @@ window.COURSE = {
     {
      "scene": 9,
      "t": 92.921,
-     "label": "一景小结"
+     "label": "景盖小结"
     }
    ],
    "lines": [

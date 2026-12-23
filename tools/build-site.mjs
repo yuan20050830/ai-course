@@ -1,6 +1,6 @@
 // 景盖 AI 课 · 静态站点生成器 v2
 // 用法：node tools/build-site.mjs          （生成 index.html + lessons/*.html + sitemap.xml + llms.txt）
-// 数据源：assets/data.js（99 集入门课）+ ../动画工程/课程/L01..L20.json（工作流实战课）
+// 数据源：assets/data.js?v=20261223（99 集入门课）+ ../动画工程/课程/L01..L20.json（工作流实战课）
 // 说明：SITE_BASE 是发布域名；还没定发布地址时先用占位，定了改这一行重跑即可。
 import fs from 'node:fs'
 import path from 'node:path'
@@ -14,7 +14,7 @@ const SHARE_Q = SHARE_CODE ? `?sharecode=${SHARE_CODE}` : ''
 const TODAY = '2026-12-19'
 
 /* ---------------- 数据 ---------------- */
-const raw = fs.readFileSync(path.join(SITE_DIR, 'assets/data.js'), 'utf8')
+const raw = fs.readFileSync(path.join(SITE_DIR, 'assets/data.js?v=20261223'), 'utf8')
 const C = JSON.parse(raw.slice(raw.indexOf('{'), raw.lastIndexOf('}') + 1))
 if (C.episodes.length !== 99) throw new Error('入门课应为 99 集，实际 ' + C.episodes.length)
 
@@ -138,7 +138,7 @@ const chips = `<button class="chip on" data-filter="all">全部<span>99</span></
 
 const epCards = eps.map((e, i) => {
   return `<a class="ep-card" data-id="${e.id}" data-stage="${e.stage.no}" data-label="第 ${e.num} 课" href="lessons/${e.id}.html" data-reveal style="--d:${(i % 4) * 60}ms">
-  <div class="ep-cover"><img src="assets/covers/${e.id}.jpg" alt="第 ${e.num} 课封面：${esc(e.subject)}" loading="lazy" width="640" height="360"><span class="ep-badge">第 ${e.num} 课</span><span class="ep-state" aria-label="已看完">✓</span></div>
+  <div class="ep-cover"><img src="assets/covers/${e.id}.jpg?v=20261223" alt="第 ${e.num} 课封面：${esc(e.subject)}" loading="lazy" width="640" height="360"><span class="ep-badge">第 ${e.num} 课</span><span class="ep-state" aria-label="已看完">✓</span></div>
   <div class="ep-body"><div class="ep-subj">${esc(e.subject)}</div><div class="ep-core">${esc(e.core)}</div>
   <div class="ep-foot"><span class="st">${esc(e.stage.name)}</span><span>${clock(e.duration)}</span></div></div>
 </a>`
@@ -172,7 +172,7 @@ const indexHtml = `<!DOCTYPE html>
 <meta property="og:description" content="99 集入门 + 20 节实战：从认识 AI，到能交活、能变现。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${SITE_BASE}">
-<meta property="og:image" content="${SITE_BASE}assets/covers/01.jpg">
+<meta property="og:image" content="${SITE_BASE}assets/covers/01.jpg?v=20261223">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${FAVICON}">
 <link rel="stylesheet" href="assets/site/site.css">
@@ -224,7 +224,7 @@ ${HEAD_JS}
       <div class="hero-art" aria-hidden="true">
         <div class="blob"></div>
         <div class="player-card">
-          <div class="pc-cover"><img src="assets/covers/01.jpg" alt=""><span class="pc-play">${PLAY}</span></div>
+          <div class="pc-cover"><img src="assets/covers/01.jpg?v=20261223" alt=""><span class="pc-play">${PLAY}</span></div>
           <div class="pc-bar"><b>第 1 课 · AI 到底是什么？</b><span>1 分 31 秒 · 认识 AI · AI 合成配音</span><div class="pc-line"><i></i></div></div>
         </div>
         <div class="float-chip c1"><span class="dot"></span>已看完 <b data-total-progress>0</b> / 99 集</div>
@@ -318,7 +318,7 @@ function introPage(e, prev, next, siblings) {
   const desc = `${e.core}。${(e.points || []).join('；')}。景盖 AI 入门课第 ${e.num} 集，${cnDur(e.duration)}，附讲稿全文与练习卡。`
   const json = JSON.stringify({
     '@context': 'https://schema.org', '@graph': [
-      { '@type': 'VideoObject', name: `第 ${e.num} 课 · ${e.subject}`, description: desc, thumbnailUrl: [`${SITE_BASE}assets/covers/${e.id}.jpg`], uploadDate: '2026-12-16T08:00:00+08:00', duration: isoDur(e.duration), url: `${SITE_BASE}lessons/${e.id}.html`, embedUrl: `${SITE_BASE}lessons/${e.id}.html`, inLanguage: 'zh-CN', isFamilyFriendly: true, publisher: { '@type': 'Person', name: '景盖' }, partOfSeries: { '@type': 'Course', name: '景盖 AI 入门课', url: SITE_BASE + '#intro' } },
+      { '@type': 'VideoObject', name: `第 ${e.num} 课 · ${e.subject}`, description: desc, thumbnailUrl: [`${SITE_BASE}assets/covers/${e.id}.jpg?v=20261223`], uploadDate: '2026-12-16T08:00:00+08:00', duration: isoDur(e.duration), url: `${SITE_BASE}lessons/${e.id}.html`, embedUrl: `${SITE_BASE}lessons/${e.id}.html`, inLanguage: 'zh-CN', isFamilyFriendly: true, publisher: { '@type': 'Person', name: '景盖' }, partOfSeries: { '@type': 'Course', name: '景盖 AI 入门课', url: SITE_BASE + '#intro' } },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: '景盖 AI 课', item: SITE_BASE }, { '@type': 'ListItem', position: 2, name: `第 ${e.num} 课 · ${e.subject}`, item: `${SITE_BASE}lessons/${e.id}.html` }] },
     ],
   })
@@ -329,7 +329,7 @@ function introPage(e, prev, next, siblings) {
   const prevLink = prev ? `<a class="nav-card" href="${prev.id}.html"><small>← 上一集</small><b>第 ${prev.num} 课 · ${esc(prev.subject)}</b></a>` : `<span class="nav-card blank"></span>`
   const nextLink = next ? `<a class="nav-card next" href="${next.id}.html"><small>下一集 →</small><b>第 ${next.num} 课 · ${esc(next.subject)}</b></a>` : `<span class="nav-card blank"></span>`
   const sideLinks = siblings.map(s => `<a class="${s.id === e.id ? 'cur' : ''}" href="${s.id}.html">第 ${s.num} 课 · ${esc(s.subject)}<span>${clock(s.duration)}</span></a>`).join('')
-  const sideNext = next ? `<a class="side-card side-next" href="${next.id}.html"><h4>下一集</h4><div class="sn-cover"><img src="../assets/covers/${next.id}.jpg" alt="" loading="lazy"></div><b>第 ${next.num} 课 · ${esc(next.subject)}</b><span>${esc(next.core)} →</span></a>` : ''
+  const sideNext = next ? `<a class="side-card side-next" href="${next.id}.html"><h4>下一集</h4><div class="sn-cover"><img src="../assets/covers/${next.id}.jpg?v=20261223" alt="" loading="lazy"></div><b>第 ${next.num} 课 · ${esc(next.subject)}</b><span>${esc(next.core)} →</span></a>` : ''
   const stickyPrev = prev ? `<a href="${prev.id}.html">← 上一集</a>` : `<a class="dis">← 上一集</a>`
   const stickyNext = next ? `<a class="primary" href="${next.id}.html">下一集 →</a>` : `<a class="dis">已是最后一课</a>`
 
@@ -345,7 +345,7 @@ function introPage(e, prev, next, siblings) {
 <meta property="og:description" content="${esc(e.core)} · ${esc(desc)}">
 <meta property="og:type" content="video.episode">
 <meta property="og:url" content="${SITE_BASE}lessons/${e.id}.html">
-<meta property="og:image" content="${SITE_BASE}assets/covers/${e.id}.jpg">
+<meta property="og:image" content="${SITE_BASE}assets/covers/${e.id}.jpg?v=20261223">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${FAVICON}">
 <link rel="stylesheet" href="../assets/site/site.css">
@@ -378,9 +378,9 @@ ${HEAD_JS}
   </div>
 
   <div class="player-box">
-    <video id="video" controls playsinline preload="metadata" poster="../assets/covers/${e.id}.jpg">
-      <source src="../assets/video/${e.id}.mp4" type="video/mp4">
-      你的浏览器不支持视频播放，<a href="../assets/video/${e.id}.mp4">点这里下载视频</a>。
+    <video id="video" controls playsinline preload="metadata" poster="../assets/covers/${e.id}.jpg?v=20261223">
+      <source src="../assets/video/${e.id}.mp4?v=20261223" type="video/mp4">
+      你的浏览器不支持视频播放，<a href="../assets/video/${e.id}.mp4?v=20261223">点这里下载视频</a>。
     </video>
   </div>
 
@@ -452,7 +452,7 @@ function longPage(L, prev, next, sibs) {
   const desc = `${L.core}。${L.no}，${L.modNo} · ${L.modName}，${min1(L.dur)}，附方法卡「${L.cardTitle}」与完整讲稿。`
   const json = JSON.stringify({
     '@context': 'https://schema.org', '@graph': [
-      { '@type': 'VideoObject', name: `${L.no} · ${L.title}`, description: desc, thumbnailUrl: [`${SITE_BASE}assets/long/covers/${L.id}.jpg`], uploadDate: '2026-12-18T12:00:00+08:00', duration: isoDur(L.dur), url: `${SITE_BASE}lessons/${L.id}.html`, embedUrl: `${SITE_BASE}lessons/${L.id}.html`, inLanguage: 'zh-CN', isFamilyFriendly: true, publisher: { '@type': 'Person', name: '景盖' }, partOfSeries: { '@type': 'Course', name: 'AI 工作流实战课', url: SITE_BASE + '#long' } },
+      { '@type': 'VideoObject', name: `${L.no} · ${L.title}`, description: desc, thumbnailUrl: [`${SITE_BASE}assets/long/covers/${L.id}.jpg?v=20261223`], uploadDate: '2026-12-18T12:00:00+08:00', duration: isoDur(L.dur), url: `${SITE_BASE}lessons/${L.id}.html`, embedUrl: `${SITE_BASE}lessons/${L.id}.html`, inLanguage: 'zh-CN', isFamilyFriendly: true, publisher: { '@type': 'Person', name: '景盖' }, partOfSeries: { '@type': 'Course', name: 'AI 工作流实战课', url: SITE_BASE + '#long' } },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: '景盖 AI 课', item: SITE_BASE }, { '@type': 'ListItem', position: 2, name: 'AI 工作流实战课', item: SITE_BASE + '#long' }, { '@type': 'ListItem', position: 3, name: `${L.no} · ${L.title}`, item: `${SITE_BASE}lessons/${L.id}.html` }] },
     ],
   })
@@ -463,7 +463,7 @@ function longPage(L, prev, next, sibs) {
   const prevLink = prev ? `<a class="nav-card" href="${prev.id}.html"><small>← 上一节</small><b>${esc(prev.no)} · ${esc(prev.title)}</b></a>` : `<span class="nav-card blank"></span>`
   const nextLink = next ? `<a class="nav-card next" href="${next.id}.html"><small>下一节 →</small><b>${esc(next.no)} · ${esc(next.title)}</b></a>` : `<span class="nav-card blank"></span>`
   const sideLinks = sibs.map(s => `<a class="${s.id === L.id ? 'cur' : ''}" href="${s.id}.html">${esc(s.no)} · ${esc(s.title)}<span>${(s.dur / 60).toFixed(1)} 分</span></a>`).join('')
-  const sideNext = next ? `<a class="side-card side-next" href="${next.id}.html"><h4>下一节</h4><div class="sn-cover"><img src="../assets/long/covers/${next.id}.jpg" alt="" loading="lazy"></div><b>${esc(next.no)} · ${esc(next.title)}</b><span>${esc(next.core)} →</span></a>` : ''
+  const sideNext = next ? `<a class="side-card side-next" href="${next.id}.html"><h4>下一节</h4><div class="sn-cover"><img src="../assets/long/covers/${next.id}.jpg?v=20261223" alt="" loading="lazy"></div><b>${esc(next.no)} · ${esc(next.title)}</b><span>${esc(next.core)} →</span></a>` : ''
   const stickyPrev = prev ? `<a href="${prev.id}.html">← 上一节</a>` : `<a class="dis">← 上一节</a>`
   const stickyNext = next ? `<a class="primary" href="${next.id}.html">下一节 →</a>` : `<a class="dis">已是最后一节</a>`
 
@@ -479,7 +479,7 @@ function longPage(L, prev, next, sibs) {
 <meta property="og:description" content="${esc(L.core)} · ${esc(L.modNo)} · ${esc(L.modName)}">
 <meta property="og:type" content="video.episode">
 <meta property="og:url" content="${SITE_BASE}lessons/${L.id}.html">
-<meta property="og:image" content="${SITE_BASE}assets/long/covers/${L.id}.jpg">
+<meta property="og:image" content="${SITE_BASE}assets/long/covers/${L.id}.jpg?v=20261223">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${FAVICON}">
 <link rel="stylesheet" href="../assets/site/site.css">
@@ -512,9 +512,9 @@ ${HEAD_JS}
   </div>
 
   <div class="player-box">
-    <video id="video" controls playsinline preload="metadata" poster="../assets/long/covers/${L.id}.jpg">
-      <source src="../assets/long/video/${L.id}.mp4" type="video/mp4">
-      你的浏览器不支持视频播放，<a href="../assets/long/video/${L.id}.mp4">点这里下载视频</a>。
+    <video id="video" controls playsinline preload="metadata" poster="../assets/long/covers/${L.id}.jpg?v=20261223">
+      <source src="../assets/long/video/${L.id}.mp4?v=20261223" type="video/mp4">
+      你的浏览器不支持视频播放，<a href="../assets/long/video/${L.id}.mp4?v=20261223">点这里下载视频</a>。
     </video>
   </div>
 

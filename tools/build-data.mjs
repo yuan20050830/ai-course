@@ -11,8 +11,8 @@ const jsonDir = path.join(proj, '动画工程', '课程')
 
 const MODES = {
   hook: '开场', note: '先看个例子', walk: '跟着做一遍', demo: '照着这样说',
-  output: '结果长什么样', host: '一景提醒', quiz: '想一想', checkanswer: '对答案',
-  practice: '换你试一次', end: '一景小结',
+  output: '结果长什么样', host: '景盖提醒', quiz: '想一想', checkanswer: '对答案',
+  practice: '换你试一次', end: '景盖小结',
 }
 
 // 每集卡片（首页/搜索用）
@@ -573,7 +573,7 @@ const eps = fs.readdirSync(jsonDir).filter(f => /^\d{2}\.json$/.test(f)).sort().
     linesCount: lines.length,
     chars: lines.reduce((a, l) => a + l.text.replace(/\s/g, '').length, 0),
     cover: `assets/covers/${id}.png`,
-    video: `assets/video/${id}.mp4`,
+    video: `assets/video/${id}.mp4?v=20261223`,
     chapters, lines, practice, points,
   }
 })
@@ -593,4 +593,4 @@ const data = {
 
 fs.writeFileSync(path.join(site, 'assets', 'data.js'),
   '// 由 tools/build-data.mjs 生成，勿手改\nwindow.COURSE = ' + JSON.stringify(data, null, 1) + '\n', 'utf8')
-console.log(`生成 assets/data.js：${eps.length} 集，总时长 ${eps.reduce((a, e) => a + e.duration, 0).toFixed(1)}s`)
+console.log(`生成 assets/data.js?v=20261223：${eps.length} 集，总时长 ${eps.reduce((a, e) => a + e.duration, 0).toFixed(1)}s`)
