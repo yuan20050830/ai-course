@@ -11,10 +11,10 @@ const PROJ_DIR = path.resolve(SITE_DIR, '..')
 const SITE_BASE = (process.env.SITE_BASE || 'https://yuanyijing-ai.app.workbuddy.host/').replace(/\/?$/, '/')
 const SHARE_CODE = process.env.SHARE_CODE !== undefined ? process.env.SHARE_CODE : 'RNBKYE6H6Y'   // SHARE_CODE='' 表示不加 ?sharecode=
 const SHARE_Q = SHARE_CODE ? `?sharecode=${SHARE_CODE}` : ''
-const TODAY = '2026-12-19'
+const TODAY = '2026-12-25'
 
 /* ---------------- 数据 ---------------- */
-const raw = fs.readFileSync(path.join(SITE_DIR, 'assets/data.js?v=20261223'), 'utf8')
+const raw = fs.readFileSync(path.join(SITE_DIR, 'assets/data.js'), 'utf8')
 const C = JSON.parse(raw.slice(raw.indexOf('{'), raw.lastIndexOf('}') + 1))
 if (C.episodes.length !== 99) throw new Error('入门课应为 99 集，实际 ' + C.episodes.length)
 
@@ -89,7 +89,7 @@ const clock = s => { s = Math.max(0, Math.floor(s)); return Math.floor(s / 60) +
 const cnDur = s => { s = Math.round(s); const m = Math.floor(s / 60), r = s % 60; return m ? `${m} 分 ${r} 秒` : `${r} 秒` }
 const min1 = s => (s / 60).toFixed(1).replace(/\.0$/, '') + ' 分钟'
 const isoDur = s => { s = Math.round(s); return 'PT' + Math.floor(s / 60) + 'M' + (s % 60) + 'S' }
-const write = (rel, html) => { const p = path.join(SITE_DIR, rel); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, html); }
+const write = (rel, html) => { const p = path.join(SITE_DIR, rel); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, /\.html$/.test(rel) ? html.replace(/\r\n/g, '\n').replace(/\n/g, '\r\n') : html); }
 
 /* ---------------- 公共片段 ---------------- */
 const HEAD_JS = `<script>document.documentElement.classList.add('js')</script>`
@@ -286,7 +286,7 @@ ${epCards}
   <section class="section tight" id="qianji">
     <div class="wrap">
       <div class="band qianji" data-reveal>
-        <div><h3>想要现成的 1000 个 AI 技能？</h3><p>千技技能包：1 个总技能 + 14 个生活场景包，让 AI 知道什么时候该用哪一条。一次买断，开卖后前 7 天创始价 ¥19.9，之后标准价 ¥39.9；开卖后可在购买页一键付款，也欢迎先进免费群了解。</p></div>
+        <div><h3>想要现成的 480 条可商用 AI 技能？</h3><p>千技技能包：1 个总技能 + 14 个生活场景包 + 30 条免费单点体验，让 AI 知道什么时候该用哪一条。现已上线，一次买断；当前价格与付款入口以千技站购买页为准。</p></div>
         <div class="lab-row"><a class="btn primary sm" href="skills.html" data-qj-event="buy_click" data-qj-label="home_band">看看千技技能包</a><a class="btn ghost sm" href="lessons/X01.html" data-qj-event="go_x01" data-qj-label="home_band">先看番外：什么是 Skill</a></div>
       </div>
     </div>
@@ -561,7 +561,7 @@ ${checks}
         ${prevLink}
         ${nextLink}
       </div>
-      <a class="soft-cta" href="../skills.html" data-qj-event="buy_click" data-qj-label="lesson_soft_cta"><div><b>想要现成的 1000 个 AI 技能？</b><span>千技技能包：1 个总技能 + 14 个生活场景包；一次买断，开卖后前 7 天创始价 ¥19.9，之后标准价 ¥39.9。开卖后可在线一键付款，也欢迎先进免费群了解。</span></div><em>去看看 →</em></a>
+      <a class="soft-cta" href="../skills.html" data-qj-event="buy_click" data-qj-label="lesson_soft_cta"><div><b>想要现成的 480 条可商用 AI 技能？</b><span>千技技能包：1 个总技能 + 14 个生活场景包 + 30 条免费单点体验；一次买断，现已上线，当前价格与付款入口以千技站购买页为准。</span></div><em>去看看 →</em></a>
     </div>
 
     <aside class="side">
@@ -610,9 +610,8 @@ if (extraLong) {
   let h = longPage(extraLong, null, null, [])
   h = h.split('lessons/L21.html').join('lessons/X01.html')
   h = h.replace('<title>番外 ·', '<title>番外篇 ·')
-  const legacyNote = `<div class="panel" style="margin:14px 0 0;border-color:#f0d9b5;background:#fffaf2"><div style="font-size:13px;line-height:1.8;color:#6b5a3e"><b>口径更新说明：</b>本集《什么是 Skill》录制于早期，片中对千技价格、群与交付方式的口头说明已过时，请按现行规则：一次买断，当前版本长期可用；只要千技还在销售，持续做兼容性维护与内容补充，已购用户免费拿千技后续更新。开卖后前 7×24 小时创始价 ¥19.9，到点恢复标准价 ¥39.9，不延期；开卖并开放线上付款后，可在千技站购买页点「立即付款」进入 10 分钟专属付款页微信扫码，核对到账后付款页显示兑换码；未开放时可先免费加入「景盖AI交流群」了解或私聊景盖人工购买（人工时段每天约 60–90 分钟，两个固定时段，不承诺秒回）。以 <a href="../skills.html" style="color:#2f6fd0">《千技技能包》说明页</a> 为准。</div></div>`
+  const legacyNote = `<div class="panel" style="margin:14px 0 0;border-color:#f0d9b5;background:#fffaf2"><div style="font-size:13px;line-height:1.8;color:#6b5a3e"><b>口径更新说明：</b>本集《什么是 Skill》录制于早期，片中对千技数量、价格、群与交付方式的口头说明为当时口径，已过时；逐字稿保留原样以对应视频，现行规则以下方说明为准。千技已上线：480 条可商用技能（473 条第三方 + 7 条原创）+ 30 条免费单点体验；一次买断，当前版本长期可用，销售期间持续维护与补充更新，已购用户免费获得后续更新。当前价格、创始价截止时间与付款状态以《千技技能包》说明页和千技站购买页为准；付款后按页面显示领取兑换码，免费群「景盖AI交流群」与买家群「千技共学群」入口以说明页为准。</div></div>`
   h = h.replace('  <div class="player-box">', legacyNote + '  <div class="player-box">', 1)
-  h = h.replace('它是一次买断的，永久有效，后续更新免费；还建了一个学习交流群，付款之后可以进。', '（口径已更新：一次买断，当前版本长期可用；销售期间持续维护与补充更新，已购用户免费拿千技后续更新；现设免费的「景盖AI交流群」与只对买家开放的「千技共学群」，详见上方说明。）')
   write('lessons/X01.html', h)
 }
 
@@ -638,7 +637,7 @@ for (const m of MODULES) {
   for (const L of m.items) llms += `- [${L.no} ${L.title}](${SITE_BASE}lessons/${L.id}.html) — ${L.core}（方法卡：${L.cardTitle}，${min1(L.dur)}）\n`
 }
 if (extraLong) llms += `\n## 番外篇\n- [番外 · ${extraLong.title}](${SITE_BASE}lessons/X01.html) — ${extraLong.core}（${min1(extraLong.dur)}，长课模板）\n`
-llms += `\n## 千技技能包（一次买断 · 开卖后可在线一键付款）\n${SITE_BASE}skills.html\n- 1 个总技能（SKILL.md，14 个场景的路由表）+ 14 个生活场景包（做饭/健身/睡眠/看病/出行/买东西/家务/猫狗植物/育儿/穿搭/钱/学习求职/日程/社交）+ 1000 条技能索引（逐条筛选、按 14 个生活场景归类与编排）。\n- 一次买断：开卖后前 7×24 小时创始价 ¥19.9，到点恢复标准价 ¥39.9，不延期；开卖前为预告状态。\n- 购买方式：开卖并开放线上付款时，在千技站购买页 https://qianji-skills.app.workbuddy.host/buy.html?sharecode=RC3MYSG763 点「立即付款」进入 10 分钟专属付款页，微信扫指定金额经营收款码；核对到账后付款页显示兑换码（自动核对未就绪或繁忙时转人工：每天约 60–90 分钟、两个固定时段，不承诺秒回）。未开放时可先免费加入「景盖AI交流群」了解或私聊景盖人工购买。\n`
+llms += `\n## 千技技能包（480 条可商用 + 30 条免费单点 · 已上线 · 一次买断）\n${SITE_BASE}skills.html\n- 1 个总技能（SKILL.md，14 个场景的路由表）+ 14 个生活场景包（做饭/健身/睡眠/看病/出行/买东西/家务/猫狗植物/育儿/穿搭/钱/学习求职/日程/社交）+ 480 条可商用技能（473 条第三方 + 7 条原创，逐条标明来源与许可）+ 30 条免费单点体验全文。\n- 一次买断，现已上线；当前版本长期可用，销售期间持续维护与补充更新，已购用户免费获得后续更新。当前价格与创始价截止时间以页面实时显示和千技站购买页为准。\n- 购买方式：在千技站购买页 https://qianji-skills.app.workbuddy.host/buy.html?sharecode=RC3MYSG763 点「立即付款」进入 10 分钟专属付款页，微信扫指定金额经营收款码；核对到账后付款页显示兑换码（自动核对未就绪或繁忙时转人工：每天约 60–90 分钟、两个固定时段，不承诺秒回）。也可先免费加入「景盖AI交流群」了解。\n`
 write('llms.txt', llms)
 
 /* ---------------- 给绝对 URL 统一补 ?sharecode=（幂等：先剥旧码再补） ---------------- */
